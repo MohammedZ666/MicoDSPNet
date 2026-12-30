@@ -1,0 +1,1308 @@
+2026-12-30 14:09:29.043087: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-30 14:09:29.044726: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-12-30 14:09:29.067860: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-30 14:09:29.067909: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-30 14:09:29.068885: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-30 14:09:29.073169: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-12-30 14:09:29.073334: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-30 14:09:29.500285: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+2026-12-30 14:09:30.000507: W external/local_tsl/tsl/lib/monitoring/collection_registry.cc:81] Trying to register 2 metrics with the same name: /tensorflow/core/bfc_allocator_delay. The old value will be erased in order to register a new one. Please check if you link the metric more than once, or if the name is already used by other metrics.
+2026-12-30 14:09:30.000667: W external/local_tsl/tsl/lib/monitoring/collection_registry.cc:81] Trying to register 2 metrics with the same name: /xla/service/gpu/compiled_programs_count. The old value will be erased in order to register a new one. Please check if you link the metric more than once, or if the name is already used by other metrics.
+2026-12-30 14:09:30.001394: W external/local_tsl/tsl/lib/monitoring/collection_registry.cc:81] Trying to register 2 metrics with the same name: /jax/pjrt/pjrt_executable_executions. The old value will be erased in order to register a new one. Please check if you link the metric more than once, or if the name is already used by other metrics.
+2026-12-30 14:09:30.001430: W external/local_tsl/tsl/lib/monitoring/collection_registry.cc:81] Trying to register 2 metrics with the same name: /jax/pjrt/pjrt_executable_execution_time_usecs. The old value will be erased in order to register a new one. Please check if you link the metric more than once, or if the name is already used by other metrics.
+2026-12-30 14:09:30.130868: I itex/core/wrapper/itex_gpu_wrapper.cc:38] Intel Extension for Tensorflow* GPU backend is loaded.
+2026-12-30 14:09:30.131142: I external/local_xla/xla/pjrt/pjrt_api.cc:67] PJRT_Api is set for device type xpu
+2026-12-30 14:09:30.131170: I external/local_xla/xla/pjrt/pjrt_api.cc:72] PJRT plugin for XPU has PJRT API version 0.33. The framework PJRT API version is 0.34.
+2026-12-30 14:09:30.143755: I external/intel_xla/xla/stream_executor/sycl/sycl_gpu_runtime.cc:134] Selected platform: Intel(R) Level-Zero
+2026-12-30 14:09:30.143934: I external/intel_xla/xla/stream_executor/sycl/sycl_gpu_runtime.cc:159] number of sub-devices is zero, expose root device.
+2026-12-30 14:09:30.147658: I external/xla/xla/service/service.cc:168] XLA service 0x6030da4859d0 initialized for platform SYCL (this does not guarantee that XLA will be used). Devices:
+2026-12-30 14:09:30.147692: I external/xla/xla/service/service.cc:176]   StreamExecutor device (0): Intel(R) Graphics [0xe20b], <undefined>
+2026-12-30 14:09:30.148419: I itex/core/devices/gpu/itex_gpu_runtime.cc:130] Selected platform: Intel(R) Level-Zero
+2026-12-30 14:09:30.148599: I itex/core/devices/gpu/itex_gpu_runtime.cc:155] number of sub-devices is zero, expose root device.
+2026-12-30 14:09:30.151814: I external/intel_xla/xla/pjrt/se_xpu_pjrt_client.cc:97] Using BFC allocator.
+2026-12-30 14:09:30.151846: I external/xla/xla/pjrt/gpu/gpu_helpers.cc:106] XLA backend allocating 11207256883 bytes on device 0 for BFCAllocator.
+2026-12-30 14:09:30.152671: I external/local_xla/xla/pjrt/pjrt_c_api_client.cc:119] PjRtCApiClient created.
+TF: 2.15.0 | ITEX: 2.15.0.1
+Devices: [PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU'), PhysicalDevice(name='/physical_device:XPU:0', device_type='XPU')]
+Found 8801 files belonging to 6 classes.
+2026-12-30 14:09:33.031190: I tensorflow/core/common_runtime/next_pluggable_device/next_pluggable_device_factory.cc:118] Created 1 TensorFlow NextPluggableDevices. Physical device type: XPU
+Found 1098 files belonging to 6 classes.
+Found 1106 files belonging to 6 classes.
+Class indices:  {'cardboard': 0, 'glass': 1, 'metal': 2, 'paper': 3, 'plastic': 4, 'trash': 5} 
+Class counts:  6
+Model: "sequential"
+_________________________________________________________________
+ Layer (type)                Output Shape              Param #   
+=================================================================
+ rescaling (Rescaling)       (None, 100, 100, 3)       0         
+                                                                 
+ mobilenetv2_1.00_100 (Func  (None, 6)                 2265670   
+ tional)                                                         
+                                                                 
+=================================================================
+Total params: 2265670 (8.64 MB)
+Trainable params: 2231558 (8.51 MB)
+Non-trainable params: 34112 (133.25 KB)
+_________________________________________________________________
+2026-12-30 14:09:34.673559: I tensorflow/core/grappler/devices.cc:66] Number of eligible GPUs (core count >= 8, compute capability >= 0.0): 0
+2026-12-30 14:09:34.673742: I tensorflow/core/grappler/clusters/single_machine.cc:361] Starting new session
+2026-12-30 14:09:34.673999: I tensorflow/core/common_runtime/next_pluggable_device/next_pluggable_device_factory.cc:118] Created 1 TensorFlow NextPluggableDevices. Physical device type: XPU
+WARNING:tensorflow:From /home/abuobaidazishan/NAS/.venv/lib/python3.11/site-packages/tensorflow/python/profiler/internal/flops_registry.py:140: tensor_shape_from_node_def_name (from tensorflow.python.framework.graph_util_impl) is deprecated and will be removed in a future version.
+Instructions for updating:
+This API was designed for TensorFlow v1. See https://www.tensorflow.org/guide/migrate for instructions on how to migrate your code to TensorFlow v2.
+2026-12-30 14:09:35,014 - tensorflow - WARNING - From /home/abuobaidazishan/NAS/.venv/lib/python3.11/site-packages/tensorflow/python/profiler/internal/flops_registry.py:140: tensor_shape_from_node_def_name (from tensorflow.python.framework.graph_util_impl) is deprecated and will be removed in a future version.
+Instructions for updating:
+This API was designed for TensorFlow v1. See https://www.tensorflow.org/guide/migrate for instructions on how to migrate your code to TensorFlow v2.
+
+=========================Options=============================
+-max_depth                  10000
+-min_bytes                  0
+-min_peak_bytes             0
+-min_residual_bytes         0
+-min_output_bytes           0
+-min_micros                 0
+-min_accelerator_micros     0
+-min_cpu_micros             0
+-min_params                 0
+-min_float_ops              1
+-min_occurrence             0
+-step                       -1
+-order_by                   float_ops
+-account_type_regexes       .*
+-start_name_regexes         .*
+-trim_name_regexes          
+-show_name_regexes          .*
+-hide_name_regexes          
+-account_displayed_op_only  true
+-select                     float_ops
+-output                     stdout:
+
+==================Model Analysis Report======================
+
+Doc:
+scope: The nodes in the model graph are organized by their names, which is hierarchical like filesystem.
+flops: Number of float operations. Note: Please read the implementation for the math behind it.
+
+Profile:
+node name | # float_ops
+_TFProfRoot (--/151.00m flops)
+  sequential/mobilenetv2_1.00_100/Conv_1/Conv2D (13.11m/13.11m flops)
+  sequential/mobilenetv2_1.00_100/block_16_project/Conv2D (9.83m/9.83m flops)
+  sequential/mobilenetv2_1.00_100/block_1_expand/Conv2D (7.68m/7.68m flops)
+  sequential/mobilenetv2_1.00_100/block_11_expand/Conv2D (5.42m/5.42m flops)
+  sequential/mobilenetv2_1.00_100/block_11_project/Conv2D (5.42m/5.42m flops)
+  sequential/mobilenetv2_1.00_100/block_12_expand/Conv2D (5.42m/5.42m flops)
+  sequential/mobilenetv2_1.00_100/block_12_project/Conv2D (5.42m/5.42m flops)
+  sequential/mobilenetv2_1.00_100/block_13_expand/Conv2D (5.42m/5.42m flops)
+  sequential/mobilenetv2_1.00_100/block_14_expand/Conv2D (4.92m/4.92m flops)
+  sequential/mobilenetv2_1.00_100/block_14_project/Conv2D (4.92m/4.92m flops)
+  sequential/mobilenetv2_1.00_100/block_15_expand/Conv2D (4.92m/4.92m flops)
+  sequential/mobilenetv2_1.00_100/block_15_project/Conv2D (4.92m/4.92m flops)
+  sequential/mobilenetv2_1.00_100/block_16_expand/Conv2D (4.92m/4.92m flops)
+  sequential/mobilenetv2_1.00_100/Conv1/Conv2D (4.32m/4.32m flops)
+  sequential/mobilenetv2_1.00_100/block_2_expand/Conv2D (4.32m/4.32m flops)
+  sequential/mobilenetv2_1.00_100/block_2_project/Conv2D (4.32m/4.32m flops)
+  sequential/mobilenetv2_1.00_100/block_3_expand/Conv2D (4.32m/4.32m flops)
+  sequential/mobilenetv2_1.00_100/block_10_project/Conv2D (3.61m/3.61m flops)
+  sequential/mobilenetv2_1.00_100/block_13_project/Conv2D (2.95m/2.95m flops)
+  sequential/mobilenetv2_1.00_100/block_1_project/Conv2D (2.88m/2.88m flops)
+  sequential/mobilenetv2_1.00_100/expanded_conv_project/Conv2D (2.56m/2.56m flops)
+  sequential/mobilenetv2_1.00_100/block_10_expand/Conv2D (2.41m/2.41m flops)
+  sequential/mobilenetv2_1.00_100/block_7_expand/Conv2D (2.41m/2.41m flops)
+  sequential/mobilenetv2_1.00_100/block_7_project/Conv2D (2.41m/2.41m flops)
+  sequential/mobilenetv2_1.00_100/block_8_expand/Conv2D (2.41m/2.41m flops)
+  sequential/mobilenetv2_1.00_100/block_8_project/Conv2D (2.41m/2.41m flops)
+  sequential/mobilenetv2_1.00_100/block_9_expand/Conv2D (2.41m/2.41m flops)
+  sequential/mobilenetv2_1.00_100/block_9_project/Conv2D (2.41m/2.41m flops)
+  sequential/mobilenetv2_1.00_100/block_4_expand/Conv2D (2.08m/2.08m flops)
+  sequential/mobilenetv2_1.00_100/block_4_project/Conv2D (2.08m/2.08m flops)
+  sequential/mobilenetv2_1.00_100/block_5_expand/Conv2D (2.08m/2.08m flops)
+  sequential/mobilenetv2_1.00_100/block_5_project/Conv2D (2.08m/2.08m flops)
+  sequential/mobilenetv2_1.00_100/block_6_expand/Conv2D (2.08m/2.08m flops)
+  sequential/mobilenetv2_1.00_100/block_2_depthwise/depthwise (1.62m/1.62m flops)
+  sequential/mobilenetv2_1.00_100/block_3_project/Conv2D (1.56m/1.56m flops)
+  sequential/mobilenetv2_1.00_100/expanded_conv_depthwise/depthwise (1.44m/1.44m flops)
+  sequential/mobilenetv2_1.00_100/block_6_project/Conv2D (1.20m/1.20m flops)
+  sequential/mobilenetv2_1.00_100/block_1_depthwise/depthwise (1.08m/1.08m flops)
+  sequential/mobilenetv2_1.00_100/block_4_depthwise/depthwise (584.06k/584.06k flops)
+  sequential/mobilenetv2_1.00_100/block_5_depthwise/depthwise (584.06k/584.06k flops)
+  sequential/mobilenetv2_1.00_100/block_11_depthwise/depthwise (508.03k/508.03k flops)
+  sequential/mobilenetv2_1.00_100/block_12_depthwise/depthwise (508.03k/508.03k flops)
+  sequential/mobilenetv2_1.00_100/block_3_depthwise/depthwise (438.05k/438.05k flops)
+  sequential/mobilenetv2_1.00_100/block_10_depthwise/depthwise (338.69k/338.69k flops)
+  sequential/mobilenetv2_1.00_100/block_7_depthwise/depthwise (338.69k/338.69k flops)
+  sequential/mobilenetv2_1.00_100/block_8_depthwise/depthwise (338.69k/338.69k flops)
+  sequential/mobilenetv2_1.00_100/block_9_depthwise/depthwise (338.69k/338.69k flops)
+  sequential/mobilenetv2_1.00_100/block_14_depthwise/depthwise (276.48k/276.48k flops)
+  sequential/mobilenetv2_1.00_100/block_15_depthwise/depthwise (276.48k/276.48k flops)
+  sequential/mobilenetv2_1.00_100/block_16_depthwise/depthwise (276.48k/276.48k flops)
+  sequential/mobilenetv2_1.00_100/block_6_depthwise/depthwise (169.34k/169.34k flops)
+  sequential/mobilenetv2_1.00_100/block_13_depthwise/depthwise (165.89k/165.89k flops)
+  sequential/rescaling/add (30.00k/30.00k flops)
+  sequential/rescaling/mul (30.00k/30.00k flops)
+  sequential/mobilenetv2_1.00_100/global_average_pooling2d/Mean (20.48k/20.48k flops)
+  sequential/mobilenetv2_1.00_100/predictions/MatMul (15.36k/15.36k flops)
+  sequential/mobilenetv2_1.00_100/block_2_add/add (15.00k/15.00k flops)
+  sequential/mobilenetv2_1.00_100/block_4_add/add (5.41k/5.41k flops)
+  sequential/mobilenetv2_1.00_100/block_5_add/add (5.41k/5.41k flops)
+  sequential/mobilenetv2_1.00_100/block_11_add/add (4.70k/4.70k flops)
+  sequential/mobilenetv2_1.00_100/block_12_add/add (4.70k/4.70k flops)
+  sequential/mobilenetv2_1.00_100/block_7_add/add (3.14k/3.14k flops)
+  sequential/mobilenetv2_1.00_100/block_8_add/add (3.14k/3.14k flops)
+  sequential/mobilenetv2_1.00_100/block_9_add/add (3.14k/3.14k flops)
+  sequential/mobilenetv2_1.00_100/block_14_add/add (2.56k/2.56k flops)
+  sequential/mobilenetv2_1.00_100/block_15_add/add (2.56k/2.56k flops)
+  sequential/mobilenetv2_1.00_100/predictions/Softmax (30/30 flops)
+  sequential/mobilenetv2_1.00_100/predictions/BiasAdd (6/6 flops)
+
+======================End of Report==========================
+FLOPs: 151.002 MFLOPs
+Epoch 1/150
+2026-12-30 14:09:38.375809: I tensorflow/core/grappler/optimizers/custom_graph_optimizer_registry.cc:117] Plugin optimizer for device_type XPU is enabled.
+2026-12-30 14:09:49.619946: I tensorflow/core/kernels/data/shuffle_dataset_op.cc:422] ShuffleDatasetV3:25: Filling up shuffle buffer (this may take a while): 2899 of 8801
+2026-12-30 14:09:58.492218: I tensorflow/core/kernels/data/shuffle_dataset_op.cc:452] Shuffle buffer filled.
+  1/138 [..............................] - ETA: 57:15 - loss: 2.2103 - accuracy: 0.0781 - f1_score: 0.03902026-12-30 14:10:10.255516: W external/tsl/tsl/framework/bfc_allocator.cc:510] Allocator (XPU_0_bfc) ran out of memory trying to allocate 11.39MiB (rounded to 11943936)requested by op 
+2026-12-30 14:10:10.255612: I external/tsl/tsl/framework/bfc_allocator.cc:1064] BFCAllocator dump for XPU_0_bfc
+2026-12-30 14:10:10.255624: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (256): 	Total Chunks: 373, Chunks in use: 372. 93.2KiB allocated for chunks. 93.0KiB in use in bin. 19.9KiB client-requested in use in bin.
+2026-12-30 14:10:10.255636: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (512): 	Total Chunks: 168, Chunks in use: 167. 113.5KiB allocated for chunks. 112.8KiB in use in bin. 96.6KiB client-requested in use in bin.
+2026-12-30 14:10:10.255646: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (1024): 	Total Chunks: 96, Chunks in use: 96. 138.0KiB allocated for chunks. 138.0KiB in use in bin. 133.7KiB client-requested in use in bin.
+2026-12-30 14:10:10.255654: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (2048): 	Total Chunks: 119, Chunks in use: 118. 346.8KiB allocated for chunks. 343.8KiB in use in bin. 334.1KiB client-requested in use in bin.
+2026-12-30 14:10:10.255662: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (4096): 	Total Chunks: 35, Chunks in use: 34. 200.5KiB allocated for chunks. 196.2KiB in use in bin. 186.1KiB client-requested in use in bin.
+2026-12-30 14:10:10.255670: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (8192): 	Total Chunks: 29, Chunks in use: 28. 370.2KiB allocated for chunks. 355.8KiB in use in bin. 349.3KiB client-requested in use in bin.
+2026-12-30 14:10:10.255680: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (16384): 	Total Chunks: 38, Chunks in use: 37. 840.2KiB allocated for chunks. 823.5KiB in use in bin. 799.8KiB client-requested in use in bin.
+2026-12-30 14:10:10.255689: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (32768): 	Total Chunks: 17, Chunks in use: 17. 635.5KiB allocated for chunks. 635.5KiB in use in bin. 593.2KiB client-requested in use in bin.
+2026-12-30 14:10:10.255727: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (65536): 	Total Chunks: 20, Chunks in use: 20. 1.88MiB allocated for chunks. 1.88MiB in use in bin. 1.88MiB client-requested in use in bin.
+2026-12-30 14:10:10.255737: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (131072): 	Total Chunks: 18, Chunks in use: 18. 3.52MiB allocated for chunks. 3.52MiB in use in bin. 3.47MiB client-requested in use in bin.
+2026-12-30 14:10:10.255745: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (262144): 	Total Chunks: 4, Chunks in use: 4. 1.37MiB allocated for chunks. 1.37MiB in use in bin. 1.27MiB client-requested in use in bin.
+2026-12-30 14:10:10.255754: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (524288): 	Total Chunks: 23, Chunks in use: 22. 14.91MiB allocated for chunks. 14.15MiB in use in bin. 14.15MiB client-requested in use in bin.
+2026-12-30 14:10:10.255761: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (1048576): 	Total Chunks: 19, Chunks in use: 18. 25.21MiB allocated for chunks. 24.06MiB in use in bin. 22.46MiB client-requested in use in bin.
+2026-12-30 14:10:10.255767: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (2097152): 	Total Chunks: 7, Chunks in use: 7. 22.62MiB allocated for chunks. 22.62MiB in use in bin. 20.56MiB client-requested in use in bin.
+2026-12-30 14:10:10.255774: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (4194304): 	Total Chunks: 39, Chunks in use: 37. 238.89MiB allocated for chunks. 227.40MiB in use in bin. 226.02MiB client-requested in use in bin.
+2026-12-30 14:10:10.255783: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (8388608): 	Total Chunks: 6, Chunks in use: 6. 64.43MiB allocated for chunks. 64.43MiB in use in bin. 59.54MiB client-requested in use in bin.
+2026-12-30 14:10:10.255791: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (16777216): 	Total Chunks: 9, Chunks in use: 9. 210.87MiB allocated for chunks. 210.87MiB in use in bin. 186.76MiB client-requested in use in bin.
+2026-12-30 14:10:10.255800: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (33554432): 	Total Chunks: 4, Chunks in use: 4. 170.46MiB allocated for chunks. 170.46MiB in use in bin. 124.44MiB client-requested in use in bin.
+2026-12-30 14:10:10.255808: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (67108864): 	Total Chunks: 2, Chunks in use: 2. 179.99MiB allocated for chunks. 179.99MiB in use in bin. 117.19MiB client-requested in use in bin.
+2026-12-30 14:10:10.255816: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (134217728): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-12-30 14:10:10.255824: I external/tsl/tsl/framework/bfc_allocator.cc:1071] Bin (268435456): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-12-30 14:10:10.255863: I external/tsl/tsl/framework/bfc_allocator.cc:1087] Bin for 11.39MiB was 8.00MiB, Chunk State: 
+2026-12-30 14:10:10.255890: I external/tsl/tsl/framework/bfc_allocator.cc:1100] Next region of size 982310912
+2026-12-30 14:10:10.255929: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208400000 of size 256 next 1
+2026-12-30 14:10:10.255958: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208400100 of size 256 next 2
+2026-12-30 14:10:10.255971: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208400200 of size 256 next 3
+2026-12-30 14:10:10.255977: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208400300 of size 256 next 4
+2026-12-30 14:10:10.255983: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208400400 of size 256 next 5
+2026-12-30 14:10:10.255989: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208400500 of size 256 next 6
+2026-12-30 14:10:10.255994: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208400600 of size 256 next 7
+2026-12-30 14:10:10.256011: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208400700 of size 256 next 8
+2026-12-30 14:10:10.256015: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208400800 of size 256 next 9
+2026-12-30 14:10:10.256019: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208400900 of size 256 next 10
+2026-12-30 14:10:10.256024: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208400a00 of size 256 next 11
+2026-12-30 14:10:10.256028: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208400b00 of size 256 next 12
+2026-12-30 14:10:10.256033: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208400c00 of size 256 next 13
+2026-12-30 14:10:10.256038: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208400d00 of size 256 next 15
+2026-12-30 14:10:10.256043: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208400e00 of size 256 next 16
+2026-12-30 14:10:10.256049: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208400f00 of size 256 next 14
+2026-12-30 14:10:10.256054: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208401000 of size 256 next 17
+2026-12-30 14:10:10.256059: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208401100 of size 256 next 964
+2026-12-30 14:10:10.256063: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208401200 of size 256 next 21
+2026-12-30 14:10:10.256067: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208401300 of size 256 next 22
+2026-12-30 14:10:10.256072: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208401400 of size 256 next 23
+2026-12-30 14:10:10.256076: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208401500 of size 256 next 30
+2026-12-30 14:10:10.256081: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208401600 of size 512 next 41
+2026-12-30 14:10:10.256086: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208401800 of size 256 next 949
+2026-12-30 14:10:10.256091: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208401900 of size 256 next 814
+2026-12-30 14:10:10.256097: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208401a00 of size 256 next 806
+2026-12-30 14:10:10.256102: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208401b00 of size 256 next 40
+2026-12-30 14:10:10.256106: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208401c00 of size 256 next 44
+2026-12-30 14:10:10.256110: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208401d00 of size 256 next 45
+2026-12-30 14:10:10.256114: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208401e00 of size 512 next 48
+2026-12-30 14:10:10.256119: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208402000 of size 512 next 28
+2026-12-30 14:10:10.256124: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208402200 of size 1280 next 29
+2026-12-30 14:10:10.256130: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208402700 of size 256 next 25
+2026-12-30 14:10:10.256135: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208402800 of size 256 next 26
+2026-12-30 14:10:10.256140: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208402900 of size 512 next 27
+2026-12-30 14:10:10.256144: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208402b00 of size 256 next 18
+2026-12-30 14:10:10.256149: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208402c00 of size 3584 next 19
+2026-12-30 14:10:10.256153: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208403a00 of size 256 next 32
+2026-12-30 14:10:10.256157: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208403b00 of size 256 next 31
+2026-12-30 14:10:10.256164: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208403c00 of size 256 next 805
+2026-12-30 14:10:10.256170: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208403d00 of size 256 next 36
+2026-12-30 14:10:10.256175: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208403e00 of size 256 next 37
+2026-12-30 14:10:10.256179: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208403f00 of size 256 next 38
+2026-12-30 14:10:10.256183: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208404000 of size 768 next 34
+2026-12-30 14:10:10.256188: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208404300 of size 2048 next 35
+2026-12-30 14:10:10.256192: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208404b00 of size 256 next 768
+2026-12-30 14:10:10.256197: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208404c00 of size 256 next 944
+2026-12-30 14:10:10.256202: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208404d00 of size 512 next 47
+2026-12-30 14:10:10.256207: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208404f00 of size 256 next 49
+2026-12-30 14:10:10.256212: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208405000 of size 256 next 51
+2026-12-30 14:10:10.256218: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208405100 of size 256 next 54
+2026-12-30 14:10:10.256222: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208405200 of size 256 next 52
+2026-12-30 14:10:10.256226: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208405300 of size 256 next 663
+2026-12-30 14:10:10.256230: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208405400 of size 256 next 57
+2026-12-30 14:10:10.256234: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208405500 of size 256 next 58
+2026-12-30 14:10:10.256240: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208405600 of size 256 next 59
+2026-12-30 14:10:10.256245: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208405700 of size 768 next 60
+2026-12-30 14:10:10.256250: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208405a00 of size 768 next 61
+2026-12-30 14:10:10.256255: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208405d00 of size 256 next 934
+2026-12-30 14:10:10.256260: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208405e00 of size 256 next 72
+2026-12-30 14:10:10.256264: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208405f00 of size 256 next 922
+2026-12-30 14:10:10.256269: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208406000 of size 256 next 661
+2026-12-30 14:10:10.256273: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208406100 of size 256 next 916
+2026-12-30 14:10:10.256277: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208406200 of size 256 next 65
+2026-12-30 14:10:10.256282: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208406300 of size 256 next 66
+2026-12-30 14:10:10.256287: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208406400 of size 256 next 67
+2026-12-30 14:10:10.256293: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208406500 of size 256 next 73
+2026-12-30 14:10:10.256298: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208406600 of size 256 next 50
+2026-12-30 14:10:10.256302: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208406700 of size 5120 next 42
+2026-12-30 14:10:10.256313: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208407b00 of size 6144 next 43
+2026-12-30 14:10:10.256340: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208409300 of size 5376 next 71
+2026-12-30 14:10:10.256350: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840a800 of size 768 next 69
+2026-12-30 14:10:10.256359: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840ab00 of size 768 next 68
+2026-12-30 14:10:10.256365: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840ae00 of size 256 next 778
+2026-12-30 14:10:10.256383: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840af00 of size 256 next 926
+2026-12-30 14:10:10.256393: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840b000 of size 256 next 925
+2026-12-30 14:10:10.256398: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840b100 of size 256 next 670
+2026-12-30 14:10:10.256402: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840b200 of size 256 next 905
+2026-12-30 14:10:10.256407: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840b300 of size 256 next 900
+2026-12-30 14:10:10.256411: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840b400 of size 256 next 674
+2026-12-30 14:10:10.256416: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840b500 of size 256 next 77
+2026-12-30 14:10:10.256421: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840b600 of size 768 next 78
+2026-12-30 14:10:10.256426: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840b900 of size 768 next 79
+2026-12-30 14:10:10.256431: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840bc00 of size 256 next 888
+2026-12-30 14:10:10.256437: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840bd00 of size 256 next 671
+2026-12-30 14:10:10.256442: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840be00 of size 256 next 695
+2026-12-30 14:10:10.256446: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840bf00 of size 256 next 898
+2026-12-30 14:10:10.256450: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840c000 of size 256 next 682
+2026-12-30 14:10:10.256454: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840c100 of size 256 next 82
+2026-12-30 14:10:10.256458: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840c200 of size 768 next 98
+2026-12-30 14:10:10.256463: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840c500 of size 768 next 101
+2026-12-30 14:10:10.256469: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840c800 of size 256 next 728
+2026-12-30 14:10:10.256474: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840c900 of size 256 next 698
+2026-12-30 14:10:10.256479: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840ca00 of size 256 next 683
+2026-12-30 14:10:10.256484: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840cb00 of size 256 next 876
+2026-12-30 14:10:10.256488: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840cc00 of size 256 next 875
+2026-12-30 14:10:10.256493: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840cd00 of size 256 next 103
+2026-12-30 14:10:10.256497: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840ce00 of size 768 next 107
+2026-12-30 14:10:10.256501: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840d100 of size 768 next 105
+2026-12-30 14:10:10.256506: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840d400 of size 768 next 740
+2026-12-30 14:10:10.256511: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840d700 of size 1024 next 56
+2026-12-30 14:10:10.256517: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840db00 of size 9216 next 55
+2026-12-30 14:10:10.256522: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020840ff00 of size 768 next 84
+2026-12-30 14:10:10.256530: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208410200 of size 768 next 83
+2026-12-30 14:10:10.256539: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208410500 of size 256 next 676
+2026-12-30 14:10:10.256543: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208410600 of size 256 next 914
+2026-12-30 14:10:10.256549: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208410700 of size 256 next 779
+2026-12-30 14:10:10.256554: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208410800 of size 256 next 912
+2026-12-30 14:10:10.256559: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208410900 of size 256 next 710
+2026-12-30 14:10:10.256563: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208410a00 of size 256 next 87
+2026-12-30 14:10:10.256567: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208410b00 of size 256 next 88
+2026-12-30 14:10:10.256572: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208410c00 of size 256 next 89
+2026-12-30 14:10:10.256576: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208410d00 of size 256 next 92
+2026-12-30 14:10:10.256580: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208410e00 of size 256 next 90
+2026-12-30 14:10:10.256586: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208410f00 of size 256 next 721
+2026-12-30 14:10:10.256617: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208411000 of size 256 next 95
+2026-12-30 14:10:10.256644: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208411100 of size 256 next 96
+2026-12-30 14:10:10.256654: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208411200 of size 256 next 97
+2026-12-30 14:10:10.256659: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208411300 of size 256 next 104
+2026-12-30 14:10:10.256666: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208411400 of size 256 next 86
+2026-12-30 14:10:10.256671: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208411500 of size 8192 next 63
+2026-12-30 14:10:10.256677: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208413500 of size 13824 next 62
+2026-12-30 14:10:10.256681: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208416b00 of size 256 next 109
+2026-12-30 14:10:10.256686: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208416c00 of size 256 next 110
+2026-12-30 14:10:10.256690: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208416d00 of size 256 next 887
+2026-12-30 14:10:10.256694: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208416e00 of size 256 next 114
+2026-12-30 14:10:10.256698: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208416f00 of size 768 next 115
+2026-12-30 14:10:10.256702: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208417200 of size 768 next 116
+2026-12-30 14:10:10.256706: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208417500 of size 256 next 892
+2026-12-30 14:10:10.256712: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208417600 of size 256 next 866
+2026-12-30 14:10:10.256717: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208417700 of size 256 next 859
+2026-12-30 14:10:10.256722: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208417800 of size 256 next 179
+2026-12-30 14:10:10.256727: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208417900 of size 256 next 700
+2026-12-30 14:10:10.256732: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208417a00 of size 256 next 119
+2026-12-30 14:10:10.256737: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208417b00 of size 1536 next 150
+2026-12-30 14:10:10.256742: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208418100 of size 256 next 703
+2026-12-30 14:10:10.256750: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208418200 of size 2816 next 154
+2026-12-30 14:10:10.256754: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208418d00 of size 256 next 155
+2026-12-30 14:10:10.256759: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208418e00 of size 256 next 156
+2026-12-30 14:10:10.256765: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208418f00 of size 1536 next 159
+2026-12-30 14:10:10.256770: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208419500 of size 1536 next 157
+2026-12-30 14:10:10.256775: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208419b00 of size 1536 next 75
+2026-12-30 14:10:10.256780: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020841a100 of size 13824 next 74
+2026-12-30 14:10:10.256784: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020841d700 of size 13824 next 80
+2026-12-30 14:10:10.256788: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208420d00 of size 1536 next 174
+2026-12-30 14:10:10.256792: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208421300 of size 1536 next 246
+2026-12-30 14:10:10.256797: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208421900 of size 1536 next 173
+2026-12-30 14:10:10.256803: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208421f00 of size 256 next 176
+2026-12-30 14:10:10.256808: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208422000 of size 256 next 177
+2026-12-30 14:10:10.256813: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208422100 of size 512 next 180
+2026-12-30 14:10:10.256818: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208422300 of size 1536 next 181
+2026-12-30 14:10:10.256823: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208422900 of size 1536 next 182
+2026-12-30 14:10:10.256828: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208422f00 of size 256 next 993
+2026-12-30 14:10:10.256833: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208423000 of size 256 next 999
+2026-12-30 14:10:10.256837: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208423100 of size 2560 next 185
+2026-12-30 14:10:10.256859: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208423b00 of size 256 next 273
+2026-12-30 14:10:10.256865: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208423c00 of size 256 next 274
+2026-12-30 14:10:10.256869: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208423d00 of size 3840 next 275
+2026-12-30 14:10:10.256875: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208424c00 of size 3840 next 276
+2026-12-30 14:10:10.256880: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208425b00 of size 3840 next 1040
+2026-12-30 14:10:10.256888: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208426a00 of size 3840 next 280
+2026-12-30 14:10:10.256892: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208427900 of size 768 next 281
+2026-12-30 14:10:10.256897: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208427c00 of size 768 next 282
+2026-12-30 14:10:10.256901: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208427f00 of size 768 next 1049
+2026-12-30 14:10:10.256905: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208428200 of size 256 next 972
+2026-12-30 14:10:10.256910: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208428300 of size 256 next 680
+2026-12-30 14:10:10.256915: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208428400 of size 256 next 285
+2026-12-30 14:10:10.256921: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208428500 of size 6144 next 94
+2026-12-30 14:10:10.256926: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208429d00 of size 18432 next 93
+2026-12-30 14:10:10.256935: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020842e500 of size 6912 next 108
+2026-12-30 14:10:10.256940: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208430000 of size 768 next 121
+2026-12-30 14:10:10.256944: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208430300 of size 768 next 120
+2026-12-30 14:10:10.256949: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208430600 of size 256 next 722
+2026-12-30 14:10:10.256953: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208430700 of size 256 next 885
+2026-12-30 14:10:10.256958: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208430800 of size 1024 next 124
+2026-12-30 14:10:10.256963: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208430c00 of size 256 next 125
+2026-12-30 14:10:10.256968: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208430d00 of size 256 next 126
+2026-12-30 14:10:10.256974: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208430e00 of size 256 next 836
+2026-12-30 14:10:10.256979: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208430f00 of size 256 next 129
+2026-12-30 14:10:10.256984: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208431000 of size 768 next 130
+2026-12-30 14:10:10.256988: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208431300 of size 768 next 131
+2026-12-30 14:10:10.256992: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208431600 of size 256 next 195
+2026-12-30 14:10:10.256996: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208431700 of size 256 next 743
+2026-12-30 14:10:10.257001: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208431800 of size 256 next 845
+2026-12-30 14:10:10.257006: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208431900 of size 256 next 827
+2026-12-30 14:10:10.257011: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208431a00 of size 256 next 712
+2026-12-30 14:10:10.257016: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208431b00 of size 256 next 123
+2026-12-30 14:10:10.257021: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208431c00 of size 10496 next 100
+2026-12-30 14:10:10.257028: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208434500 of size 24576 next 99
+2026-12-30 14:10:10.257032: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843a500 of size 768 next 135
+2026-12-30 14:10:10.257036: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843a800 of size 768 next 134
+2026-12-30 14:10:10.257041: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843ab00 of size 256 next 968
+2026-12-30 14:10:10.257046: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843ac00 of size 256 next 976
+2026-12-30 14:10:10.257051: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843ad00 of size 256 next 693
+2026-12-30 14:10:10.257056: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843ae00 of size 256 next 858
+2026-12-30 14:10:10.257061: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843af00 of size 256 next 724
+2026-12-30 14:10:10.257066: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843b000 of size 256 next 139
+2026-12-30 14:10:10.257071: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843b100 of size 256 next 140
+2026-12-30 14:10:10.257077: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843b200 of size 256 next 141
+2026-12-30 14:10:10.257083: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843b300 of size 256 next 144
+2026-12-30 14:10:10.257087: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843b400 of size 256 next 142
+2026-12-30 14:10:10.257094: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843b500 of size 256 next 985
+2026-12-30 14:10:10.257098: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843b600 of size 256 next 147
+2026-12-30 14:10:10.257103: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843b700 of size 256 next 148
+2026-12-30 14:10:10.257108: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843b800 of size 256 next 149
+2026-12-30 14:10:10.257113: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843b900 of size 2048 next 137
+2026-12-30 14:10:10.257118: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843c100 of size 6912 next 138
+2026-12-30 14:10:10.257123: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843dc00 of size 1536 next 158
+2026-12-30 14:10:10.257129: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843e200 of size 256 next 161
+2026-12-30 14:10:10.257133: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843e300 of size 256 next 162
+2026-12-30 14:10:10.257137: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843e400 of size 256 next 811
+2026-12-30 14:10:10.257141: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843e500 of size 256 next 166
+2026-12-30 14:10:10.257145: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843e600 of size 1536 next 167
+2026-12-30 14:10:10.257151: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843ec00 of size 1536 next 168
+2026-12-30 14:10:10.257156: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843f200 of size 256 next 983
+2026-12-30 14:10:10.257161: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843f300 of size 256 next 981
+2026-12-30 14:10:10.257166: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843f400 of size 2560 next 171
+2026-12-30 14:10:10.257171: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020843fe00 of size 1792 next 112
+2026-12-30 14:10:10.257176: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208440500 of size 24576 next 111
+2026-12-30 14:10:10.257181: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208446500 of size 24576 next 117
+2026-12-30 14:10:10.257187: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020844c500 of size 24576 next 127
+2026-12-30 14:10:10.257194: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208452500 of size 24576 next 132
+2026-12-30 14:10:10.257201: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208458500 of size 13824 next 160
+2026-12-30 14:10:10.257209: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020845bb00 of size 13824 next 175
+2026-12-30 14:10:10.257216: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020845f100 of size 1536 next 187
+2026-12-30 14:10:10.257221: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020845f700 of size 1536 next 186
+2026-12-30 14:10:10.257226: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020845fd00 of size 256 next 823
+2026-12-30 14:10:10.257230: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020845fe00 of size 256 next 832
+2026-12-30 14:10:10.257234: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020845ff00 of size 2560 next 191
+2026-12-30 14:10:10.257239: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208460900 of size 256 next 192
+2026-12-30 14:10:10.257243: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208460a00 of size 256 next 193
+2026-12-30 14:10:10.257248: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208460b00 of size 512 next 196
+2026-12-30 14:10:10.257253: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208460d00 of size 1536 next 197
+2026-12-30 14:10:10.257262: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208461300 of size 1536 next 198
+2026-12-30 14:10:10.257267: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208461900 of size 512 next 735
+2026-12-30 14:10:10.257271: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208461b00 of size 512 next 1022
+2026-12-30 14:10:10.257275: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208461d00 of size 512 next 1005
+2026-12-30 14:10:10.257280: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208461f00 of size 2304 next 189
+2026-12-30 14:10:10.257285: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208462800 of size 13824 next 190
+2026-12-30 14:10:10.257292: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208465e00 of size 1536 next 202
+2026-12-30 14:10:10.257297: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208466400 of size 1536 next 201
+2026-12-30 14:10:10.257302: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208466a00 of size 512 next 982
+2026-12-30 14:10:10.257316: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208466c00 of size 512 next 787
+2026-12-30 14:10:10.257328: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208466e00 of size 512 next 788
+2026-12-30 14:10:10.257334: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208467000 of size 512 next 798
+2026-12-30 14:10:10.257338: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208467200 of size 256 next 804
+2026-12-30 14:10:10.257342: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208467300 of size 256 next 998
+2026-12-30 14:10:10.257348: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208467400 of size 256 next 1008
+2026-12-30 14:10:10.257353: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208467500 of size 256 next 206
+2026-12-30 14:10:10.257358: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208467600 of size 256 next 207
+2026-12-30 14:10:10.257364: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208467700 of size 256 next 208
+2026-12-30 14:10:10.257369: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208467800 of size 512 next 211
+2026-12-30 14:10:10.257374: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208467a00 of size 512 next 209
+2026-12-30 14:10:10.257378: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208467c00 of size 512 next 261
+2026-12-30 14:10:10.257382: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208467e00 of size 512 next 214
+2026-12-30 14:10:10.257387: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208468000 of size 256 next 215
+2026-12-30 14:10:10.257392: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208468100 of size 256 next 216
+2026-12-30 14:10:10.257397: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208468200 of size 2304 next 217
+2026-12-30 14:10:10.257402: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208468b00 of size 2560 next 204
+2026-12-30 14:10:10.257406: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208469500 of size 13824 next 205
+2026-12-30 14:10:10.257412: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020846cb00 of size 512 next 773
+2026-12-30 14:10:10.257417: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020846cd00 of size 512 next 1014
+2026-12-30 14:10:10.257442: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020846cf00 of size 3584 next 221
+2026-12-30 14:10:10.257448: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020846dd00 of size 256 next 222
+2026-12-30 14:10:10.257454: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020846de00 of size 256 next 223
+2026-12-30 14:10:10.257497: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020846df00 of size 2304 next 224
+2026-12-30 14:10:10.257510: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020846e800 of size 2304 next 225
+2026-12-30 14:10:10.257516: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020846f100 of size 2304 next 294
+2026-12-30 14:10:10.257522: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020846fa00 of size 2816 next 146
+2026-12-30 14:10:10.257527: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208470500 of size 49152 next 145
+2026-12-30 14:10:10.257535: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020847c500 of size 512 next 229
+2026-12-30 14:10:10.257539: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020847c700 of size 512 next 230
+2026-12-30 14:10:10.257543: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020847c900 of size 256 next 708
+2026-12-30 14:10:10.257547: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020847ca00 of size 256 next 1010
+2026-12-30 14:10:10.257552: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020847cb00 of size 256 next 812
+2026-12-30 14:10:10.257558: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020847cc00 of size 256 next 233
+2026-12-30 14:10:10.257563: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020847cd00 of size 2304 next 234
+2026-12-30 14:10:10.257568: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020847d600 of size 2304 next 235
+2026-12-30 14:10:10.257573: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020847df00 of size 512 next 749
+2026-12-30 14:10:10.257578: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020847e100 of size 512 next 801
+2026-12-30 14:10:10.257584: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020847e300 of size 3584 next 238
+2026-12-30 14:10:10.257588: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020847f100 of size 2304 next 239
+2026-12-30 14:10:10.257593: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020847fa00 of size 2304 next 240
+2026-12-30 14:10:10.257597: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208480300 of size 256 next 715
+2026-12-30 14:10:10.257601: I external/tsl/tsl/framework/bfc_allocator.cc:1120] Free  at ffffb80208480400 of size 4352 next 797
+2026-12-30 14:10:10.257606: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208481500 of size 256 next 227
+2026-12-30 14:10:10.257612: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208481600 of size 20736 next 226
+2026-12-30 14:10:10.257619: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208486700 of size 512 next 243
+2026-12-30 14:10:10.257624: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208486900 of size 512 next 244
+2026-12-30 14:10:10.257628: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208486b00 of size 1024 next 247
+2026-12-30 14:10:10.257632: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208486f00 of size 2304 next 248
+2026-12-30 14:10:10.257636: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208487800 of size 2304 next 249
+2026-12-30 14:10:10.257641: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208488100 of size 2304 next 1019
+2026-12-30 14:10:10.257648: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208488a00 of size 2304 next 252
+2026-12-30 14:10:10.257653: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208489300 of size 2304 next 253
+2026-12-30 14:10:10.257659: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208489c00 of size 2304 next 254
+2026-12-30 14:10:10.257664: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020848a500 of size 768 next 257
+2026-12-30 14:10:10.257672: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020848a800 of size 256 next 799
+2026-12-30 14:10:10.257676: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020848a900 of size 256 next 938
+2026-12-30 14:10:10.257680: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020848aa00 of size 256 next 942
+2026-12-30 14:10:10.257685: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020848ab00 of size 256 next 918
+2026-12-30 14:10:10.257690: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020848ac00 of size 256 next 929
+2026-12-30 14:10:10.257695: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020848ad00 of size 256 next 936
+2026-12-30 14:10:10.257700: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020848ae00 of size 768 next 945
+2026-12-30 14:10:10.257705: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020848b100 of size 768 next 1038
+2026-12-30 14:10:10.257711: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020848b400 of size 1024 next 242
+2026-12-30 14:10:10.257716: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020848b800 of size 36096 next 153
+2026-12-30 14:10:10.257722: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208494500 of size 98304 next 152
+2026-12-30 14:10:10.257727: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802084ac500 of size 256 next 258
+2026-12-30 14:10:10.257732: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802084ac600 of size 256 next 259
+2026-12-30 14:10:10.257737: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802084ac700 of size 768 next 262
+2026-12-30 14:10:10.257742: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802084aca00 of size 768 next 260
+2026-12-30 14:10:10.257747: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802084acd00 of size 768 next 1036
+2026-12-30 14:10:10.257752: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802084ad000 of size 768 next 265
+2026-12-30 14:10:10.257793: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802084ad300 of size 256 next 266
+2026-12-30 14:10:10.257803: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802084ad400 of size 256 next 267
+2026-12-30 14:10:10.257808: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802084ad500 of size 3840 next 268
+2026-12-30 14:10:10.257812: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802084ae400 of size 3840 next 269
+2026-12-30 14:10:10.257819: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802084af300 of size 3840 next 1032
+2026-12-30 14:10:10.257827: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802084b0200 of size 5120 next 256
+2026-12-30 14:10:10.257831: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802084b1600 of size 20736 next 255
+2026-12-30 14:10:10.257837: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802084b6700 of size 9216 next 365
+2026-12-30 14:10:10.257841: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802084b8b00 of size 9216 next 366
+2026-12-30 14:10:10.257845: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802084baf00 of size 13824 next 371
+2026-12-30 14:10:10.257852: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802084be500 of size 24576 next 164
+2026-12-30 14:10:10.257860: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802084c4500 of size 98304 next 163
+2026-12-30 14:10:10.257866: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802084dc500 of size 98304 next 169
+2026-12-30 14:10:10.257874: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802084f4500 of size 98304 next 178
+2026-12-30 14:10:10.257880: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020850c500 of size 98304 next 183
+2026-12-30 14:10:10.257889: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208524500 of size 98304 next 194
+2026-12-30 14:10:10.257895: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020853c500 of size 98304 next 199
+2026-12-30 14:10:10.257902: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208554500 of size 2048 next 348
+2026-12-30 14:10:10.257907: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208554d00 of size 2048 next 349
+2026-12-30 14:10:10.257912: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208555500 of size 6144 next 354
+2026-12-30 14:10:10.257918: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208556d00 of size 6144 next 355
+2026-12-30 14:10:10.257923: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208558500 of size 512 next 356
+2026-12-30 14:10:10.257927: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208558700 of size 512 next 357
+2026-12-30 14:10:10.257931: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208558900 of size 512 next 358
+2026-12-30 14:10:10.257935: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208558b00 of size 3584 next 359
+2026-12-30 14:10:10.257940: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208559900 of size 3584 next 360
+2026-12-30 14:10:10.257945: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020855a700 of size 512 next 361
+2026-12-30 14:10:10.257950: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020855a900 of size 512 next 362
+2026-12-30 14:10:10.257955: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020855ab00 of size 512 next 363
+2026-12-30 14:10:10.257960: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020855ad00 of size 512 next 364
+2026-12-30 14:10:10.257964: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020855af00 of size 256 next 367
+2026-12-30 14:10:10.257968: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020855b000 of size 256 next 368
+2026-12-30 14:10:10.257973: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020855b100 of size 256 next 369
+2026-12-30 14:10:10.257977: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020855b200 of size 256 next 370
+2026-12-30 14:10:10.257982: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020855b300 of size 768 next 372
+2026-12-30 14:10:10.257987: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020855b600 of size 768 next 373
+2026-12-30 14:10:10.257992: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020855b900 of size 1024 next 331
+2026-12-30 14:10:10.257998: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020855bd00 of size 30720 next 330
+2026-12-30 14:10:10.258005: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208563500 of size 768 next 374
+2026-12-30 14:10:10.258009: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208563800 of size 5376 next 375
+2026-12-30 14:10:10.258013: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208564d00 of size 5376 next 376
+2026-12-30 14:10:10.258017: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208566200 of size 768 next 377
+2026-12-30 14:10:10.258023: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208566500 of size 768 next 378
+2026-12-30 14:10:10.258028: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208566800 of size 768 next 379
+2026-12-30 14:10:10.258033: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208566b00 of size 768 next 380
+2026-12-30 14:10:10.258038: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208566e00 of size 13824 next 381
+2026-12-30 14:10:10.258046: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020856a400 of size 13824 next 382
+2026-12-30 14:10:10.258056: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020856da00 of size 256 next 383
+2026-12-30 14:10:10.258060: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020856db00 of size 256 next 384
+2026-12-30 14:10:10.258064: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020856dc00 of size 256 next 385
+2026-12-30 14:10:10.258069: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020856dd00 of size 256 next 386
+2026-12-30 14:10:10.258073: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020856de00 of size 13824 next 387
+2026-12-30 14:10:10.258080: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208571400 of size 13824 next 388
+2026-12-30 14:10:10.258087: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208574a00 of size 768 next 389
+2026-12-30 14:10:10.258092: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208574d00 of size 768 next 390
+2026-12-30 14:10:10.258097: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208575000 of size 768 next 391
+2026-12-30 14:10:10.258103: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208575300 of size 768 next 392
+2026-12-30 14:10:10.258108: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208575600 of size 5376 next 393
+2026-12-30 14:10:10.258113: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208576b00 of size 5376 next 394
+2026-12-30 14:10:10.258118: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208578000 of size 768 next 395
+2026-12-30 14:10:10.258123: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208578300 of size 768 next 396
+2026-12-30 14:10:10.258127: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208578600 of size 768 next 397
+2026-12-30 14:10:10.258131: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208578900 of size 768 next 398
+2026-12-30 14:10:10.258135: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208578c00 of size 18432 next 399
+2026-12-30 14:10:10.258143: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020857d400 of size 18432 next 400
+2026-12-30 14:10:10.258149: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208581c00 of size 256 next 401
+2026-12-30 14:10:10.258155: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208581d00 of size 256 next 402
+2026-12-30 14:10:10.258160: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208581e00 of size 256 next 403
+2026-12-30 14:10:10.258165: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208581f00 of size 256 next 404
+2026-12-30 14:10:10.258169: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208582000 of size 24576 next 405
+2026-12-30 14:10:10.258175: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208588000 of size 24576 next 406
+2026-12-30 14:10:10.258181: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020858e000 of size 768 next 407
+2026-12-30 14:10:10.258186: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020858e300 of size 768 next 408
+2026-12-30 14:10:10.258191: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020858e600 of size 768 next 409
+2026-12-30 14:10:10.258196: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020858e900 of size 768 next 410
+2026-12-30 14:10:10.258201: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020858ec00 of size 6912 next 411
+2026-12-30 14:10:10.258206: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208590700 of size 6912 next 412
+2026-12-30 14:10:10.258211: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208592200 of size 768 next 413
+2026-12-30 14:10:10.258215: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208592500 of size 768 next 414
+2026-12-30 14:10:10.258221: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208592800 of size 768 next 415
+2026-12-30 14:10:10.258226: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208592b00 of size 768 next 416
+2026-12-30 14:10:10.258231: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208592e00 of size 38656 next 213
+2026-12-30 14:10:10.258238: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020859c500 of size 147456 next 212
+2026-12-30 14:10:10.258264: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085c0500 of size 3840 next 286
+2026-12-30 14:10:10.258276: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085c1400 of size 3840 next 1045
+2026-12-30 14:10:10.258287: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085c2300 of size 3840 next 289
+2026-12-30 14:10:10.258291: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085c3200 of size 3840 next 290
+2026-12-30 14:10:10.258296: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085c4100 of size 3840 next 291
+2026-12-30 14:10:10.258301: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085c5000 of size 256 next 681
+2026-12-30 14:10:10.258306: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085c5100 of size 256 next 690
+2026-12-30 14:10:10.258311: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085c5200 of size 256 next 1050
+2026-12-30 14:10:10.258316: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085c5300 of size 6912 next 295
+2026-12-30 14:10:10.258320: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085c6e00 of size 768 next 296
+2026-12-30 14:10:10.258324: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085c7100 of size 768 next 297
+2026-12-30 14:10:10.258328: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085c7400 of size 1536 next 300
+2026-12-30 14:10:10.258333: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085c7a00 of size 4608 next 278
+2026-12-30 14:10:10.258339: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085c8c00 of size 34560 next 277
+2026-12-30 14:10:10.258347: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d1300 of size 3840 next 301
+2026-12-30 14:10:10.258351: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d2200 of size 3840 next 1057
+2026-12-30 14:10:10.258357: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d3100 of size 3840 next 304
+2026-12-30 14:10:10.258361: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d4000 of size 3840 next 305
+2026-12-30 14:10:10.258365: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d4f00 of size 3840 next 306
+2026-12-30 14:10:10.258370: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d5e00 of size 1280 next 1062
+2026-12-30 14:10:10.258378: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d6300 of size 256 next 697
+2026-12-30 14:10:10.258383: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d6400 of size 768 next 727
+2026-12-30 14:10:10.258388: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d6700 of size 768 next 874
+2026-12-30 14:10:10.258393: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d6a00 of size 768 next 873
+2026-12-30 14:10:10.258398: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d6d00 of size 768 next 718
+2026-12-30 14:10:10.258403: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d7000 of size 768 next 143
+2026-12-30 14:10:10.258409: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d7300 of size 768 next 717
+2026-12-30 14:10:10.258414: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d7600 of size 256 next 861
+2026-12-30 14:10:10.258422: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d7700 of size 256 next 742
+2026-12-30 14:10:10.258426: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d7800 of size 256 next 684
+2026-12-30 14:10:10.258430: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d7900 of size 256 next 897
+2026-12-30 14:10:10.258435: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d7a00 of size 256 next 864
+2026-12-30 14:10:10.258441: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d7b00 of size 256 next 309
+2026-12-30 14:10:10.258446: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d7c00 of size 256 next 310
+2026-12-30 14:10:10.258451: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d7d00 of size 256 next 311
+2026-12-30 14:10:10.258456: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d7e00 of size 1280 next 314
+2026-12-30 14:10:10.258461: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d8300 of size 1280 next 312
+2026-12-30 14:10:10.258465: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d8800 of size 512 next 790
+2026-12-30 14:10:10.258470: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d8a00 of size 512 next 766
+2026-12-30 14:10:10.258474: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d8c00 of size 512 next 767
+2026-12-30 14:10:10.258478: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d8e00 of size 512 next 924
+2026-12-30 14:10:10.258483: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d9000 of size 256 next 943
+2026-12-30 14:10:10.258489: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d9100 of size 256 next 317
+2026-12-30 14:10:10.258494: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d9200 of size 256 next 318
+2026-12-30 14:10:10.258499: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d9300 of size 256 next 319
+2026-12-30 14:10:10.258503: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d9400 of size 256 next 326
+2026-12-30 14:10:10.258508: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d9500 of size 256 next 327
+2026-12-30 14:10:10.258512: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d9600 of size 256 next 328
+2026-12-30 14:10:10.258516: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d9700 of size 256 next 329
+2026-12-30 14:10:10.258520: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d9800 of size 256 next 332
+2026-12-30 14:10:10.258525: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d9900 of size 256 next 293
+2026-12-30 14:10:10.258530: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085d9a00 of size 34560 next 292
+2026-12-30 14:10:10.258538: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085e2100 of size 5120 next 320
+2026-12-30 14:10:10.258543: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085e3500 of size 5120 next 321
+2026-12-30 14:10:10.258548: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085e4900 of size 1536 next 1007
+2026-12-30 14:10:10.258556: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085e4f00 of size 1536 next 228
+2026-12-30 14:10:10.258561: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085e5500 of size 2304 next 725
+2026-12-30 14:10:10.258566: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085e5e00 of size 2304 next 792
+2026-12-30 14:10:10.258572: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085e6700 of size 2560 next 325
+2026-12-30 14:10:10.258577: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085e7100 of size 256 next 333
+2026-12-30 14:10:10.258581: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085e7200 of size 256 next 334
+2026-12-30 14:10:10.258587: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085e7300 of size 256 next 335
+2026-12-30 14:10:10.258592: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085e7400 of size 3584 next 336
+2026-12-30 14:10:10.258597: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085e8200 of size 3584 next 337
+2026-12-30 14:10:10.258602: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085e9000 of size 256 next 338
+2026-12-30 14:10:10.258607: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085e9100 of size 256 next 339
+2026-12-30 14:10:10.258613: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085e9200 of size 256 next 340
+2026-12-30 14:10:10.258618: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085e9300 of size 256 next 341
+2026-12-30 14:10:10.258622: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085e9400 of size 1280 next 342
+2026-12-30 14:10:10.258626: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085e9900 of size 1280 next 343
+2026-12-30 14:10:10.258631: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085e9e00 of size 256 next 344
+2026-12-30 14:10:10.258635: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085e9f00 of size 256 next 345
+2026-12-30 14:10:10.258640: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085ea000 of size 256 next 346
+2026-12-30 14:10:10.258645: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085ea100 of size 256 next 347
+2026-12-30 14:10:10.258650: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085ea200 of size 256 next 350
+2026-12-30 14:10:10.258655: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085ea300 of size 256 next 351
+2026-12-30 14:10:10.258661: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085ea400 of size 256 next 352
+2026-12-30 14:10:10.258665: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085ea500 of size 256 next 353
+2026-12-30 14:10:10.258669: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085ea600 of size 512 next 308
+2026-12-30 14:10:10.258673: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085ea800 of size 48384 next 220
+2026-12-30 14:10:10.258680: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802085f6500 of size 221184 next 219
+2026-12-30 14:10:10.258687: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020862c500 of size 221184 next 231
+2026-12-30 14:10:10.258695: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208662500 of size 221184 next 236
+2026-12-30 14:10:10.258703: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208698500 of size 221184 next 245
+2026-12-30 14:10:10.258709: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802086ce500 of size 221184 next 250
+2026-12-30 14:10:10.258733: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208704500 of size 98304 next 470
+2026-12-30 14:10:10.258744: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020871c500 of size 98304 next 471
+2026-12-30 14:10:10.258752: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208734500 of size 98304 next 476
+2026-12-30 14:10:10.258758: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020874c500 of size 98304 next 477
+2026-12-30 14:10:10.258764: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208764500 of size 98304 next 488
+2026-12-30 14:10:10.258770: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020877c500 of size 98304 next 489
+2026-12-30 14:10:10.258776: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208794500 of size 147456 next 264
+2026-12-30 14:10:10.258782: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802087b8500 of size 368640 next 263
+2026-12-30 14:10:10.258794: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208812500 of size 24576 next 417
+2026-12-30 14:10:10.258800: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208818500 of size 256 next 418
+2026-12-30 14:10:10.258804: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208818600 of size 256 next 419
+2026-12-30 14:10:10.258809: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208818700 of size 256 next 420
+2026-12-30 14:10:10.258813: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208818800 of size 256 next 421
+2026-12-30 14:10:10.258818: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208818900 of size 24576 next 422
+2026-12-30 14:10:10.258826: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020881e900 of size 24576 next 423
+2026-12-30 14:10:10.258833: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208824900 of size 768 next 424
+2026-12-30 14:10:10.258839: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208824c00 of size 768 next 425
+2026-12-30 14:10:10.258844: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208824f00 of size 768 next 426
+2026-12-30 14:10:10.258849: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208825200 of size 768 next 427
+2026-12-30 14:10:10.258854: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208825500 of size 6912 next 428
+2026-12-30 14:10:10.258859: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208827000 of size 6912 next 429
+2026-12-30 14:10:10.258863: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208828b00 of size 768 next 430
+2026-12-30 14:10:10.258868: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208828e00 of size 768 next 431
+2026-12-30 14:10:10.258872: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208829100 of size 768 next 432
+2026-12-30 14:10:10.258876: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208829400 of size 768 next 433
+2026-12-30 14:10:10.258881: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208829700 of size 24576 next 434
+2026-12-30 14:10:10.258889: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020882f700 of size 24576 next 435
+2026-12-30 14:10:10.258897: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208835700 of size 256 next 436
+2026-12-30 14:10:10.258902: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208835800 of size 256 next 437
+2026-12-30 14:10:10.258907: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208835900 of size 256 next 438
+2026-12-30 14:10:10.258912: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208835a00 of size 256 next 439
+2026-12-30 14:10:10.258917: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208835b00 of size 24576 next 440
+2026-12-30 14:10:10.258924: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020883bb00 of size 24576 next 441
+2026-12-30 14:10:10.258930: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208841b00 of size 768 next 442
+2026-12-30 14:10:10.258934: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208841e00 of size 768 next 443
+2026-12-30 14:10:10.258938: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208842100 of size 768 next 444
+2026-12-30 14:10:10.258943: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208842400 of size 768 next 445
+2026-12-30 14:10:10.258948: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208842700 of size 6912 next 446
+2026-12-30 14:10:10.258954: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208844200 of size 6912 next 447
+2026-12-30 14:10:10.258959: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208845d00 of size 768 next 448
+2026-12-30 14:10:10.258966: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208846000 of size 768 next 449
+2026-12-30 14:10:10.258971: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208846300 of size 768 next 450
+2026-12-30 14:10:10.258976: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208846600 of size 768 next 451
+2026-12-30 14:10:10.258980: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208846900 of size 49152 next 452
+2026-12-30 14:10:10.258986: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208852900 of size 49152 next 453
+2026-12-30 14:10:10.258992: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020885e900 of size 256 next 454
+2026-12-30 14:10:10.258997: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020885ea00 of size 256 next 455
+2026-12-30 14:10:10.259003: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020885eb00 of size 256 next 456
+2026-12-30 14:10:10.259007: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020885ec00 of size 256 next 457
+2026-12-30 14:10:10.259011: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020885ed00 of size 98304 next 458
+2026-12-30 14:10:10.259017: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208876d00 of size 98304 next 459
+2026-12-30 14:10:10.259023: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020888ed00 of size 1536 next 460
+2026-12-30 14:10:10.259028: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020888f300 of size 1536 next 461
+2026-12-30 14:10:10.259033: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020888f900 of size 1536 next 462
+2026-12-30 14:10:10.259038: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020888ff00 of size 1536 next 463
+2026-12-30 14:10:10.259043: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208890500 of size 13824 next 464
+2026-12-30 14:10:10.259051: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208893b00 of size 13824 next 465
+2026-12-30 14:10:10.259058: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208897100 of size 1536 next 466
+2026-12-30 14:10:10.259063: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208897700 of size 1536 next 467
+2026-12-30 14:10:10.259069: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208897d00 of size 1536 next 468
+2026-12-30 14:10:10.259074: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208898300 of size 1536 next 469
+2026-12-30 14:10:10.259079: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208898900 of size 256 next 472
+2026-12-30 14:10:10.259084: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208898a00 of size 256 next 473
+2026-12-30 14:10:10.259088: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208898b00 of size 256 next 474
+2026-12-30 14:10:10.259093: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208898c00 of size 256 next 475
+2026-12-30 14:10:10.259097: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208898d00 of size 1536 next 478
+2026-12-30 14:10:10.259101: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208899300 of size 1536 next 479
+2026-12-30 14:10:10.259106: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208899900 of size 1536 next 480
+2026-12-30 14:10:10.259111: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208899f00 of size 1536 next 481
+2026-12-30 14:10:10.259117: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020889a500 of size 13824 next 482
+2026-12-30 14:10:10.259123: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020889db00 of size 13824 next 483
+2026-12-30 14:10:10.259129: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802088a1100 of size 1536 next 484
+2026-12-30 14:10:10.259135: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802088a1700 of size 1536 next 485
+2026-12-30 14:10:10.259140: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802088a1d00 of size 1536 next 486
+2026-12-30 14:10:10.259144: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802088a2300 of size 1536 next 487
+2026-12-30 14:10:10.259149: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802088a2900 of size 256 next 490
+2026-12-30 14:10:10.259154: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802088a2a00 of size 256 next 491
+2026-12-30 14:10:10.259159: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802088a2b00 of size 256 next 492
+2026-12-30 14:10:10.259164: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802088a2c00 of size 256 next 493
+2026-12-30 14:10:10.259169: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802088a2d00 of size 1536 next 495
+2026-12-30 14:10:10.259173: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802088a3300 of size 1536 next 496
+2026-12-30 14:10:10.259177: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802088a3900 of size 1536 next 497
+2026-12-30 14:10:10.259181: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802088a3f00 of size 1536 next 498
+2026-12-30 14:10:10.259186: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802088a4500 of size 16384 next 271
+2026-12-30 14:10:10.259210: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802088a8500 of size 614400 next 270
+2026-12-30 14:10:10.259218: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020893e500 of size 614400 next 283
+2026-12-30 14:10:10.259225: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802089d4500 of size 614400 next 288
+2026-12-30 14:10:10.259233: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208a6a500 of size 614400 next 298
+2026-12-30 14:10:10.259239: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208b00500 of size 614400 next 303
+2026-12-30 14:10:10.259245: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208b96500 of size 221184 next 540
+2026-12-30 14:10:10.259250: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208bcc500 of size 512 next 541
+2026-12-30 14:10:10.259256: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208bcc700 of size 512 next 542
+2026-12-30 14:10:10.259261: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208bcc900 of size 512 next 543
+2026-12-30 14:10:10.259266: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208bccb00 of size 512 next 544
+2026-12-30 14:10:10.259271: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208bccd00 of size 221184 next 545
+2026-12-30 14:10:10.259279: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208c02d00 of size 221184 next 546
+2026-12-30 14:10:10.259286: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208c38d00 of size 2304 next 547
+2026-12-30 14:10:10.259291: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208c39600 of size 2304 next 548
+2026-12-30 14:10:10.259296: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208c39f00 of size 2304 next 549
+2026-12-30 14:10:10.259300: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208c3a800 of size 2304 next 550
+2026-12-30 14:10:10.259305: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208c3b100 of size 20736 next 551
+2026-12-30 14:10:10.259310: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208c40200 of size 20736 next 552
+2026-12-30 14:10:10.259317: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208c45300 of size 2304 next 553
+2026-12-30 14:10:10.259322: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208c45c00 of size 2304 next 554
+2026-12-30 14:10:10.259331: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208c46500 of size 2304 next 555
+2026-12-30 14:10:10.259336: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208c46e00 of size 2304 next 556
+2026-12-30 14:10:10.259340: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208c47700 of size 221184 next 557
+2026-12-30 14:10:10.259346: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208c7d700 of size 221184 next 558
+2026-12-30 14:10:10.259352: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208cb3700 of size 512 next 559
+2026-12-30 14:10:10.259357: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208cb3900 of size 512 next 560
+2026-12-30 14:10:10.259362: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208cb3b00 of size 512 next 561
+2026-12-30 14:10:10.259367: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208cb3d00 of size 512 next 562
+2026-12-30 14:10:10.259373: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208cb3f00 of size 221184 next 563
+2026-12-30 14:10:10.259380: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208ce9f00 of size 221184 next 564
+2026-12-30 14:10:10.259388: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208d1ff00 of size 2304 next 565
+2026-12-30 14:10:10.259393: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208d20800 of size 2304 next 566
+2026-12-30 14:10:10.259398: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208d21100 of size 2304 next 567
+2026-12-30 14:10:10.259403: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208d21a00 of size 2304 next 568
+2026-12-30 14:10:10.259409: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208d22300 of size 20736 next 569
+2026-12-30 14:10:10.259416: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208d27400 of size 20736 next 570
+2026-12-30 14:10:10.259422: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208d2c500 of size 2304 next 571
+2026-12-30 14:10:10.259426: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208d2ce00 of size 2304 next 572
+2026-12-30 14:10:10.259431: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208d2d700 of size 2304 next 573
+2026-12-30 14:10:10.259435: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208d2e000 of size 2304 next 574
+2026-12-30 14:10:10.259439: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208d2e900 of size 368640 next 575
+2026-12-30 14:10:10.259445: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208d88900 of size 416768 next 316
+2026-12-30 14:10:10.259451: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208dee500 of size 1228800 next 315
+2026-12-30 14:10:10.259456: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f1a500 of size 98304 next 494
+2026-12-30 14:10:10.259463: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f32500 of size 13824 next 499
+2026-12-30 14:10:10.259470: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f35b00 of size 1536 next 500
+2026-12-30 14:10:10.259475: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f36100 of size 1536 next 501
+2026-12-30 14:10:10.259480: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f36700 of size 1536 next 502
+2026-12-30 14:10:10.259485: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f36d00 of size 1536 next 503
+2026-12-30 14:10:10.259489: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f37300 of size 98304 next 504
+2026-12-30 14:10:10.259494: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f4f300 of size 98304 next 505
+2026-12-30 14:10:10.259505: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f67300 of size 256 next 506
+2026-12-30 14:10:10.259510: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f67400 of size 256 next 507
+2026-12-30 14:10:10.259515: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f67500 of size 256 next 508
+2026-12-30 14:10:10.259521: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f67600 of size 256 next 509
+2026-12-30 14:10:10.259526: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f67700 of size 98304 next 510
+2026-12-30 14:10:10.259532: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f7f700 of size 98304 next 511
+2026-12-30 14:10:10.259538: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f97700 of size 1536 next 512
+2026-12-30 14:10:10.259542: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f97d00 of size 1536 next 513
+2026-12-30 14:10:10.259547: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f98300 of size 1536 next 514
+2026-12-30 14:10:10.259552: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f98900 of size 1536 next 515
+2026-12-30 14:10:10.259557: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f98f00 of size 13824 next 516
+2026-12-30 14:10:10.259565: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f9c500 of size 13824 next 517
+2026-12-30 14:10:10.259571: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208f9fb00 of size 1536 next 518
+2026-12-30 14:10:10.259576: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208fa0100 of size 1536 next 519
+2026-12-30 14:10:10.259582: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208fa0700 of size 1536 next 520
+2026-12-30 14:10:10.259586: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208fa0d00 of size 1536 next 521
+2026-12-30 14:10:10.259590: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208fa1300 of size 147456 next 522
+2026-12-30 14:10:10.259596: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208fc5300 of size 147456 next 523
+2026-12-30 14:10:10.259603: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208fe9300 of size 512 next 524
+2026-12-30 14:10:10.259608: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208fe9500 of size 512 next 525
+2026-12-30 14:10:10.259613: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208fe9700 of size 512 next 526
+2026-12-30 14:10:10.259618: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208fe9900 of size 512 next 527
+2026-12-30 14:10:10.259623: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80208fe9b00 of size 221184 next 528
+2026-12-30 14:10:10.259630: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020901fb00 of size 221184 next 529
+2026-12-30 14:10:10.259636: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209055b00 of size 2304 next 530
+2026-12-30 14:10:10.259640: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209056400 of size 2304 next 531
+2026-12-30 14:10:10.259644: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209056d00 of size 2304 next 532
+2026-12-30 14:10:10.259649: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209057600 of size 2304 next 533
+2026-12-30 14:10:10.259654: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209057f00 of size 20736 next 534
+2026-12-30 14:10:10.259676: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020905d000 of size 20736 next 535
+2026-12-30 14:10:10.259686: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209062100 of size 2304 next 536
+2026-12-30 14:10:10.259691: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209062a00 of size 2304 next 537
+2026-12-30 14:10:10.259701: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209063300 of size 2304 next 538
+2026-12-30 14:10:10.259706: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209063c00 of size 2304 next 539
+2026-12-30 14:10:10.259710: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209064500 of size 286720 next 323
+2026-12-30 14:10:10.259716: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802090aa500 of size 1638400 next 322
+2026-12-30 14:10:10.259723: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020923a500 of size 768 next 576
+2026-12-30 14:10:10.259728: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020923a800 of size 768 next 577
+2026-12-30 14:10:10.259734: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020923ab00 of size 768 next 578
+2026-12-30 14:10:10.259739: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020923ae00 of size 768 next 579
+2026-12-30 14:10:10.259744: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020923b100 of size 614400 next 580
+2026-12-30 14:10:10.259752: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802092d1100 of size 614400 next 581
+2026-12-30 14:10:10.259757: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209367100 of size 3840 next 582
+2026-12-30 14:10:10.259762: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209368000 of size 3840 next 583
+2026-12-30 14:10:10.259766: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209368f00 of size 3840 next 584
+2026-12-30 14:10:10.259770: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209369e00 of size 3840 next 585
+2026-12-30 14:10:10.259775: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020936ad00 of size 34560 next 586
+2026-12-30 14:10:10.259783: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209373400 of size 34560 next 587
+2026-12-30 14:10:10.259790: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020937bb00 of size 3840 next 588
+2026-12-30 14:10:10.259795: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020937ca00 of size 3840 next 589
+2026-12-30 14:10:10.259800: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020937d900 of size 3840 next 590
+2026-12-30 14:10:10.259805: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020937e800 of size 3840 next 591
+2026-12-30 14:10:10.259809: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020937f700 of size 614400 next 592
+2026-12-30 14:10:10.259815: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209415700 of size 614400 next 593
+2026-12-30 14:10:10.259821: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802094ab700 of size 768 next 594
+2026-12-30 14:10:10.259826: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802094aba00 of size 768 next 595
+2026-12-30 14:10:10.259831: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802094abd00 of size 768 next 596
+2026-12-30 14:10:10.259836: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802094ac000 of size 768 next 597
+2026-12-30 14:10:10.259841: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802094ac300 of size 614400 next 598
+2026-12-30 14:10:10.259849: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209542300 of size 614400 next 599
+2026-12-30 14:10:10.259855: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802095d8300 of size 3840 next 600
+2026-12-30 14:10:10.259859: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802095d9200 of size 3840 next 601
+2026-12-30 14:10:10.259863: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802095da100 of size 3840 next 602
+2026-12-30 14:10:10.259867: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802095db000 of size 3840 next 603
+2026-12-30 14:10:10.259875: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802095dbf00 of size 34560 next 604
+2026-12-30 14:10:10.259882: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802095e4600 of size 34560 next 605
+2026-12-30 14:10:10.259888: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802095ecd00 of size 3840 next 606
+2026-12-30 14:10:10.259892: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802095edc00 of size 3840 next 607
+2026-12-30 14:10:10.259896: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802095eeb00 of size 3840 next 608
+2026-12-30 14:10:10.259901: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802095efa00 of size 3840 next 609
+2026-12-30 14:10:10.259906: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802095f0900 of size 614400 next 610
+2026-12-30 14:10:10.259914: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209686900 of size 614400 next 611
+2026-12-30 14:10:10.259920: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020971c900 of size 768 next 612
+2026-12-30 14:10:10.259925: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020971cc00 of size 768 next 613
+2026-12-30 14:10:10.259931: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020971cf00 of size 768 next 614
+2026-12-30 14:10:10.259936: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020971d200 of size 768 next 615
+2026-12-30 14:10:10.259940: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020971d500 of size 614400 next 616
+2026-12-30 14:10:10.259946: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802097b3500 of size 614400 next 617
+2026-12-30 14:10:10.259951: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209849500 of size 3840 next 618
+2026-12-30 14:10:10.259957: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020984a400 of size 3840 next 619
+2026-12-30 14:10:10.259962: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020984b300 of size 3840 next 620
+2026-12-30 14:10:10.259967: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020984c200 of size 3840 next 621
+2026-12-30 14:10:10.259972: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020984d100 of size 34560 next 622
+2026-12-30 14:10:10.259979: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209855800 of size 34560 next 623
+2026-12-30 14:10:10.259985: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020985df00 of size 3840 next 624
+2026-12-30 14:10:10.259989: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020985ee00 of size 3840 next 625
+2026-12-30 14:10:10.259993: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020985fd00 of size 3840 next 626
+2026-12-30 14:10:10.259999: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209860c00 of size 3840 next 627
+2026-12-30 14:10:10.260004: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209861b00 of size 1228800 next 628
+2026-12-30 14:10:10.260011: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020998db00 of size 1228800 next 629
+2026-12-30 14:10:10.260019: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209ab9b00 of size 1280 next 630
+2026-12-30 14:10:10.260024: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209aba000 of size 1280 next 631
+2026-12-30 14:10:10.260029: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209aba500 of size 1280 next 632
+2026-12-30 14:10:10.260035: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209abaa00 of size 1280 next 633
+2026-12-30 14:10:10.260040: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209abaf00 of size 1638400 next 634
+2026-12-30 14:10:10.260047: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209c4af00 of size 1638400 next 635
+2026-12-30 14:10:10.260054: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209ddaf00 of size 5120 next 636
+2026-12-30 14:10:10.260058: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209ddc300 of size 5120 next 637
+2026-12-30 14:10:10.260063: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209ddd700 of size 5120 next 638
+2026-12-30 14:10:10.260067: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209ddeb00 of size 5120 next 639
+2026-12-30 14:10:10.260072: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209ddff00 of size 30720 next 640
+2026-12-30 14:10:10.260080: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209de7700 of size 30720 next 641
+2026-12-30 14:10:10.260086: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209deef00 of size 256 next 642
+2026-12-30 14:10:10.260092: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209def000 of size 256 next 643
+2026-12-30 14:10:10.260097: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209def100 of size 256 next 644
+2026-12-30 14:10:10.260101: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209def200 of size 256 next 645
+2026-12-30 14:10:10.260106: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209def300 of size 256 next 646
+2026-12-30 14:10:10.260110: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209def400 of size 256 next 647
+2026-12-30 14:10:10.260115: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209def500 of size 256 next 648
+2026-12-30 14:10:10.260120: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209def600 of size 256 next 649
+2026-12-30 14:10:10.260125: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209def700 of size 256 next 650
+2026-12-30 14:10:10.260146: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209def800 of size 256 next 651
+2026-12-30 14:10:10.260153: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209def900 of size 256 next 652
+2026-12-30 14:10:10.260158: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209defa00 of size 256 next 653
+2026-12-30 14:10:10.260164: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209defb00 of size 256 next 654
+2026-12-30 14:10:10.260168: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209defc00 of size 256 next 655
+2026-12-30 14:10:10.260172: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209defd00 of size 256 next 656
+2026-12-30 14:10:10.260176: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209defe00 of size 256 next 657
+2026-12-30 14:10:10.260181: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209deff00 of size 256 next 658
+2026-12-30 14:10:10.260186: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209df0000 of size 256 next 659
+2026-12-30 14:10:10.260191: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209df0100 of size 256 next 660
+2026-12-30 14:10:10.260196: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209df0200 of size 2304 next 726
+2026-12-30 14:10:10.260201: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209df0b00 of size 2304 next 1018
+2026-12-30 14:10:10.260207: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209df1400 of size 2304 next 784
+2026-12-30 14:10:10.260211: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209df1d00 of size 2304 next 761
+2026-12-30 14:10:10.260216: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209df2600 of size 2304 next 251
+2026-12-30 14:10:10.260221: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209df2f00 of size 2304 next 762
+2026-12-30 14:10:10.260226: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209df3800 of size 2304 next 1021
+2026-12-30 14:10:10.260238: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209df4100 of size 2304 next 284
+2026-12-30 14:10:10.260242: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209df4a00 of size 2304 next 785
+2026-12-30 14:10:10.260246: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209df5300 of size 2304 next 1023
+2026-12-30 14:10:10.260252: I external/tsl/tsl/framework/bfc_allocator.cc:1120] Free  at ffffb80209df5c00 of size 17152 next 1117
+2026-12-30 14:10:10.260258: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209df9f00 of size 256 next 818
+2026-12-30 14:10:10.260263: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfa000 of size 256 next 819
+2026-12-30 14:10:10.260268: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfa100 of size 256 next 820
+2026-12-30 14:10:10.260273: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfa200 of size 256 next 1074
+2026-12-30 14:10:10.260278: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfa300 of size 256 next 822
+2026-12-30 14:10:10.260284: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfa400 of size 256 next 33
+2026-12-30 14:10:10.260289: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfa500 of size 256 next 953
+2026-12-30 14:10:10.260294: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfa600 of size 256 next 810
+2026-12-30 14:10:10.260299: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfa700 of size 256 next 950
+2026-12-30 14:10:10.260303: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfa800 of size 256 next 946
+2026-12-30 14:10:10.260307: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfa900 of size 256 next 39
+2026-12-30 14:10:10.260312: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfaa00 of size 256 next 977
+2026-12-30 14:10:10.260316: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfab00 of size 256 next 324
+2026-12-30 14:10:10.260321: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfac00 of size 1536 next 974
+2026-12-30 14:10:10.260326: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfb200 of size 256 next 1073
+2026-12-30 14:10:10.260331: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfb300 of size 256 next 973
+2026-12-30 14:10:10.260337: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfb400 of size 3584 next 971
+2026-12-30 14:10:10.260342: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfc200 of size 256 next 816
+2026-12-30 14:10:10.260346: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfc300 of size 256 next 967
+2026-12-30 14:10:10.260354: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfc400 of size 1280 next 20
+2026-12-30 14:10:10.260358: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfc900 of size 256 next 958
+2026-12-30 14:10:10.260362: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfca00 of size 256 next 948
+2026-12-30 14:10:10.260368: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfcb00 of size 256 next 911
+2026-12-30 14:10:10.260373: I external/tsl/tsl/framework/bfc_allocator.cc:1120] Free  at ffffb80209dfcc00 of size 768 next 956
+2026-12-30 14:10:10.260378: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfcf00 of size 256 next 691
+2026-12-30 14:10:10.260382: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfd000 of size 256 next 694
+2026-12-30 14:10:10.260386: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfd100 of size 256 next 963
+2026-12-30 14:10:10.260391: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfd200 of size 256 next 954
+2026-12-30 14:10:10.260397: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfd300 of size 3584 next 951
+2026-12-30 14:10:10.260402: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfe100 of size 256 next 962
+2026-12-30 14:10:10.260408: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfe200 of size 256 next 714
+2026-12-30 14:10:10.260413: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfe300 of size 256 next 24
+2026-12-30 14:10:10.260418: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfe400 of size 256 next 947
+2026-12-30 14:10:10.260423: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209dfe500 of size 23296 next 978
+2026-12-30 14:10:10.260431: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80209e04000 of size 63922176 next 809
+2026-12-30 14:10:10.260437: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020dafa000 of size 23040000 next 933
+2026-12-30 14:10:10.260443: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8020f0f3000 of size 23040000 next 807
+2026-12-30 14:10:10.260449: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802106ec000 of size 23040000 next 696
+2026-12-30 14:10:10.260456: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80211ce5000 of size 1384448 next 128
+2026-12-30 14:10:10.260463: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80211e37000 of size 1384448 next 901
+2026-12-30 14:10:10.260470: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80211f89000 of size 1384448 next 862
+2026-12-30 14:10:10.260478: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802120db000 of size 2076672 next 687
+2026-12-30 14:10:10.260484: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802122d6000 of size 6230016 next 113
+2026-12-30 14:10:10.260489: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802128c7000 of size 10579968 next 667
+2026-12-30 14:10:10.260495: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802132de000 of size 38478080 next 952
+2026-12-30 14:10:10.260502: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80215790100 of size 20480 next 941
+2026-12-30 14:10:10.260510: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80215795100 of size 768 next 800
+2026-12-30 14:10:10.260515: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80215795400 of size 768 next 939
+2026-12-30 14:10:10.260520: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80215795700 of size 1536 next 937
+2026-12-30 14:10:10.260525: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80215795d00 of size 5376 next 64
+2026-12-30 14:10:10.260531: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80215797200 of size 3841536 next 70
+2026-12-30 14:10:10.260538: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80215b41000 of size 18432 next 930
+2026-12-30 14:10:10.260544: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80215b45800 of size 20480 next 76
+2026-12-30 14:10:10.260549: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80215b4a800 of size 256 next 732
+2026-12-30 14:10:10.260553: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80215b4a900 of size 256 next 713
+2026-12-30 14:10:10.260558: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80215b4aa00 of size 256 next 733
+2026-12-30 14:10:10.260563: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80215b4ab00 of size 256 next 969
+2026-12-30 14:10:10.260568: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80215b4ac00 of size 256 next 815
+2026-12-30 14:10:10.260573: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80215b4ad00 of size 256 next 923
+2026-12-30 14:10:10.260581: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80215b4ae00 of size 5376 next 920
+2026-12-30 14:10:10.260587: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80215b4c300 of size 26873856 next 889
+2026-12-30 14:10:10.260609: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802174ed300 of size 8306688 next 915
+2026-12-30 14:10:10.260640: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80217cd9300 of size 8306688 next 886
+2026-12-30 14:10:10.260650: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802184c5300 of size 8306688 next 133
+2026-12-30 14:10:10.260660: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80218cb1300 of size 8306688 next 869
+2026-12-30 14:10:10.260666: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021949d300 of size 8306688 next 872
+2026-12-30 14:10:10.260674: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80219c89300 of size 8306688 next 741
+2026-12-30 14:10:10.260680: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021a475300 of size 8306688 next 867
+2026-12-30 14:10:10.260685: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021ac61300 of size 8306688 next 699
+2026-12-30 14:10:10.260691: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021b44d300 of size 2408448 next 702
+2026-12-30 14:10:10.260698: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021b699300 of size 802816 next 865
+2026-12-30 14:10:10.260705: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021b75d300 of size 802816 next 745
+2026-12-30 14:10:10.260713: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021b821300 of size 802816 next 835
+2026-12-30 14:10:10.260719: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021b8e5300 of size 3489792 next 857
+2026-12-30 14:10:10.260724: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021bc39300 of size 8306688 next 853
+2026-12-30 14:10:10.260730: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021c425300 of size 11059200 next 850
+2026-12-30 14:10:10.260737: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021ceb1300 of size 4816896 next 841
+2026-12-30 14:10:10.260745: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021d349300 of size 4816896 next 136
+2026-12-30 14:10:10.260751: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021d7e1300 of size 4816896 next 744
+2026-12-30 14:10:10.260759: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021dc79300 of size 4816896 next 871
+2026-12-30 14:10:10.260765: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021e111300 of size 4816896 next 817
+2026-12-30 14:10:10.260771: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021e5a9300 of size 4816896 next 860
+2026-12-30 14:10:10.260776: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021ea41300 of size 4816896 next 771
+2026-12-30 14:10:10.260783: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021eed9300 of size 802816 next 851
+2026-12-30 14:10:10.260790: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021ef9d300 of size 802816 next 847
+2026-12-30 14:10:10.260797: I external/tsl/tsl/framework/bfc_allocator.cc:1120] Free  at ffffb8021f061300 of size 14848 next 1175
+2026-12-30 14:10:10.260803: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021f064d00 of size 256 next 1176
+2026-12-30 14:10:10.260807: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021f064e00 of size 256 next 1177
+2026-12-30 14:10:10.260812: I external/tsl/tsl/framework/bfc_allocator.cc:1120] Free  at ffffb8021f064f00 of size 787456 next 839
+2026-12-30 14:10:10.260817: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021f125300 of size 802816 next 834
+2026-12-30 14:10:10.260824: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021f1e9300 of size 1605632 next 995
+2026-12-30 14:10:10.260832: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021f371300 of size 4816896 next 990
+2026-12-30 14:10:10.260841: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021f809300 of size 4816896 next 746
+2026-12-30 14:10:10.260847: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8021fca1300 of size 4816896 next 759
+2026-12-30 14:10:10.260854: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80220139300 of size 4816896 next 734
+2026-12-30 14:10:10.260860: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802205d1300 of size 4816896 next 844
+2026-12-30 14:10:10.260868: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80220a69300 of size 4816896 next 994
+2026-12-30 14:10:10.260875: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80220f01300 of size 4816896 next 782
+2026-12-30 14:10:10.260882: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80221399300 of size 4816896 next 1002
+2026-12-30 14:10:10.260888: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80221831300 of size 1204224 next 826
+2026-12-30 14:10:10.260894: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80221957300 of size 1204224 next 992
+2026-12-30 14:10:10.260900: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80221a7d300 of size 1204224 next 737
+2026-12-30 14:10:10.260906: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80221ba3300 of size 1204224 next 1004
+2026-12-30 14:10:10.260913: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80221cc9300 of size 4816896 next 997
+2026-12-30 14:10:10.260921: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80222161300 of size 7225344 next 772
+2026-12-30 14:10:10.260926: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80222845300 of size 7225344 next 736
+2026-12-30 14:10:10.260932: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80222f29300 of size 7225344 next 1000
+2026-12-30 14:10:10.260938: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022360d300 of size 7225344 next 986
+2026-12-30 14:10:10.260944: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80223cf1300 of size 7225344 next 1016
+2026-12-30 14:10:10.260952: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802243d5300 of size 7225344 next 996
+2026-12-30 14:10:10.260959: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80224ab9300 of size 7225344 next 1012
+2026-12-30 14:10:10.260967: I external/tsl/tsl/framework/bfc_allocator.cc:1120] Free  at ffffb8022519d300 of size 1204224 next 1006
+2026-12-30 14:10:10.260972: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802252c3300 of size 1204224 next 795
+2026-12-30 14:10:10.260978: I external/tsl/tsl/framework/bfc_allocator.cc:1120] Free  at ffffb802253e9300 of size 4816896 next 1001
+2026-12-30 14:10:10.260984: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80225881300 of size 7225344 next 1020
+2026-12-30 14:10:10.260990: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80225f65300 of size 7225344 next 774
+2026-12-30 14:10:10.260997: I external/tsl/tsl/framework/bfc_allocator.cc:1120] Free  at ffffb80226649300 of size 7225344 next 1025
+2026-12-30 14:10:10.261005: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80226d2d300 of size 10081280 next 910
+2026-12-30 14:10:10.261011: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802276ca700 of size 10240000 next 751
+2026-12-30 14:10:10.261016: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022808e700 of size 10240000 next 961
+2026-12-30 14:10:10.261022: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80228a52700 of size 37935616 next 81
+2026-12-30 14:10:10.261029: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022ae80100 of size 6912 next 102
+2026-12-30 14:10:10.261034: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022ae81c00 of size 1385984 next 895
+2026-12-30 14:10:10.261045: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022afd4200 of size 6912 next 118
+2026-12-30 14:10:10.261049: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022afd5d00 of size 256 next 965
+2026-12-30 14:10:10.261053: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022afd5e00 of size 256 next 747
+2026-12-30 14:10:10.261058: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022afd5f00 of size 256 next 959
+2026-12-30 14:10:10.261062: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022afd6000 of size 256 next 955
+2026-12-30 14:10:10.261082: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022afd6100 of size 256 next 789
+2026-12-30 14:10:10.261089: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022afd6200 of size 256 next 890
+2026-12-30 14:10:10.261094: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022afd6300 of size 256 next 849
+2026-12-30 14:10:10.261100: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022afd6400 of size 256 next 852
+2026-12-30 14:10:10.261105: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022afd6500 of size 256 next 884
+2026-12-30 14:10:10.261110: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022afd6600 of size 256 next 957
+2026-12-30 14:10:10.261115: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022afd6700 of size 256 next 750
+2026-12-30 14:10:10.261121: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022afd6800 of size 256 next 748
+2026-12-30 14:10:10.261126: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022afd6900 of size 256 next 793
+2026-12-30 14:10:10.261130: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022afd6a00 of size 256 next 794
+2026-12-30 14:10:10.261134: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022afd6b00 of size 256 next 882
+2026-12-30 14:10:10.261139: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022afd6c00 of size 6912 next 879
+2026-12-30 14:10:10.261143: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022afd8700 of size 15360000 next 753
+2026-12-30 14:10:10.261151: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022be7e700 of size 1384448 next 899
+2026-12-30 14:10:10.261158: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022bfd0700 of size 2455552 next 781
+2026-12-30 14:10:10.261165: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022c227f00 of size 3840000 next 928
+2026-12-30 14:10:10.261170: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022c5d1700 of size 7680000 next 754
+2026-12-30 14:10:10.261176: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022cd24700 of size 28433152 next 880
+2026-12-30 14:10:10.261182: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022e842200 of size 1536 next 828
+2026-12-30 14:10:10.261187: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022e842800 of size 1536 next 870
+2026-12-30 14:10:10.261193: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022e842e00 of size 768 next 813
+2026-12-30 14:10:10.261198: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022e843100 of size 768 next 935
+2026-12-30 14:10:10.261203: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022e843400 of size 256 next 932
+2026-12-30 14:10:10.261208: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022e843500 of size 256 next 940
+2026-12-30 14:10:10.261213: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022e843600 of size 256 next 791
+2026-12-30 14:10:10.261218: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022e843700 of size 768 next 868
+2026-12-30 14:10:10.261223: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022e843a00 of size 13824 next 151
+2026-12-30 14:10:10.261235: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022e847000 of size 808960 next 854
+2026-12-30 14:10:10.261242: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022e90c800 of size 13824 next 170
+2026-12-30 14:10:10.261250: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022e90fe00 of size 3840000 next 46
+2026-12-30 14:10:10.261255: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022ecb9600 of size 3840000 next 979
+2026-12-30 14:10:10.261261: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022f062e00 of size 7680000 next 970
+2026-12-30 14:10:10.261267: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8022f7b5e00 of size 24317952 next 842
+2026-12-30 14:10:10.261273: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ee6e00 of size 13824 next 184
+2026-12-30 14:10:10.261281: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eea400 of size 256 next 780
+2026-12-30 14:10:10.261286: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eea500 of size 768 next 931
+2026-12-30 14:10:10.261291: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eea800 of size 256 next 664
+2026-12-30 14:10:10.261297: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eea900 of size 256 next 678
+2026-12-30 14:10:10.261302: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eeaa00 of size 256 next 917
+2026-12-30 14:10:10.261307: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eeab00 of size 256 next 921
+2026-12-30 14:10:10.261312: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eeac00 of size 256 next 672
+2026-12-30 14:10:10.261316: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eead00 of size 256 next 688
+2026-12-30 14:10:10.261320: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eeae00 of size 256 next 673
+2026-12-30 14:10:10.261325: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eeaf00 of size 256 next 837
+2026-12-30 14:10:10.261329: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eeb000 of size 1536 next 831
+2026-12-30 14:10:10.261334: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eeb600 of size 256 next 769
+2026-12-30 14:10:10.261339: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eeb700 of size 256 next 927
+2026-12-30 14:10:10.261344: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eeb800 of size 768 next 668
+2026-12-30 14:10:10.261349: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eebb00 of size 768 next 85
+2026-12-30 14:10:10.261354: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eebe00 of size 1024 next 829
+2026-12-30 14:10:10.261358: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eec200 of size 13824 next 200
+2026-12-30 14:10:10.261363: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eef800 of size 768 next 679
+2026-12-30 14:10:10.261369: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eefb00 of size 256 next 913
+2026-12-30 14:10:10.261373: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eefc00 of size 256 next 908
+2026-12-30 14:10:10.261378: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eefd00 of size 256 next 669
+2026-12-30 14:10:10.261384: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eefe00 of size 256 next 686
+2026-12-30 14:10:10.261389: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eeff00 of size 1280 next 824
+2026-12-30 14:10:10.261394: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef0400 of size 2304 next 1009
+2026-12-30 14:10:10.261402: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef0d00 of size 2304 next 987
+2026-12-30 14:10:10.261408: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef1600 of size 256 next 662
+2026-12-30 14:10:10.261413: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef1700 of size 256 next 909
+2026-12-30 14:10:10.261417: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef1800 of size 256 next 665
+2026-12-30 14:10:10.261422: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef1900 of size 768 next 904
+2026-12-30 14:10:10.261427: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef1c00 of size 768 next 907
+2026-12-30 14:10:10.261432: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef1f00 of size 768 next 666
+2026-12-30 14:10:10.261437: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef2200 of size 256 next 106
+2026-12-30 14:10:10.261441: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef2300 of size 256 next 896
+2026-12-30 14:10:10.261446: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef2400 of size 256 next 919
+2026-12-30 14:10:10.261450: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef2500 of size 256 next 894
+2026-12-30 14:10:10.261454: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef2600 of size 256 next 883
+2026-12-30 14:10:10.261459: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef2700 of size 256 next 989
+2026-12-30 14:10:10.261464: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef2800 of size 20736 next 218
+2026-12-30 14:10:10.261472: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef7900 of size 1536 next 203
+2026-12-30 14:10:10.261477: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef7f00 of size 1536 next 783
+2026-12-30 14:10:10.261483: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef8500 of size 1536 next 210
+2026-12-30 14:10:10.261488: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef8b00 of size 1536 next 760
+2026-12-30 14:10:10.261493: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef9100 of size 1536 next 241
+2026-12-30 14:10:10.261497: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef9700 of size 1536 next 1003
+2026-12-30 14:10:10.261503: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230ef9d00 of size 20736 next 237
+2026-12-30 14:10:10.261509: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230efee00 of size 256 next 902
+2026-12-30 14:10:10.261514: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230efef00 of size 256 next 675
+2026-12-30 14:10:10.261519: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eff000 of size 256 next 903
+2026-12-30 14:10:10.261524: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eff100 of size 768 next 893
+2026-12-30 14:10:10.261529: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eff400 of size 768 next 704
+2026-12-30 14:10:10.261547: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230eff700 of size 768 next 705
+2026-12-30 14:10:10.261557: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230effa00 of size 768 next 891
+2026-12-30 14:10:10.261563: I external/tsl/tsl/framework/bfc_allocator.cc:1120] Free  at ffffb80230effd00 of size 3072 next 1013
+2026-12-30 14:10:10.261571: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230f00900 of size 768 next 122
+2026-12-30 14:10:10.261575: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230f00c00 of size 768 next 881
+2026-12-30 14:10:10.261580: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230f00f00 of size 768 next 689
+2026-12-30 14:10:10.261584: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230f01200 of size 768 next 706
+2026-12-30 14:10:10.261592: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230f01500 of size 256 next 906
+2026-12-30 14:10:10.261597: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230f01600 of size 256 next 1024
+2026-12-30 14:10:10.261602: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230f01700 of size 256 next 677
+2026-12-30 14:10:10.261607: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230f01800 of size 256 next 707
+2026-12-30 14:10:10.261613: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230f01900 of size 256 next 878
+2026-12-30 14:10:10.261618: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230f01a00 of size 256 next 1015
+2026-12-30 14:10:10.261623: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230f01b00 of size 20736 next 1017
+2026-12-30 14:10:10.261629: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80230f06c00 of size 94197248 next 232
+2026-12-30 14:10:10.261635: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802368dc200 of size 3840 next 1026
+2026-12-30 14:10:10.261641: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802368dd100 of size 3840 next 1027
+2026-12-30 14:10:10.261649: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802368de000 of size 256 next 863
+2026-12-30 14:10:10.261654: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802368de100 of size 256 next 720
+2026-12-30 14:10:10.261659: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802368de200 of size 256 next 966
+2026-12-30 14:10:10.261664: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802368de300 of size 256 next 877
+2026-12-30 14:10:10.261669: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802368de400 of size 256 next 838
+2026-12-30 14:10:10.261674: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802368de500 of size 256 next 731
+2026-12-30 14:10:10.261679: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802368de600 of size 256 next 756
+2026-12-30 14:10:10.261683: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802368de700 of size 256 next 701
+2026-12-30 14:10:10.261687: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802368de800 of size 256 next 833
+2026-12-30 14:10:10.261691: I external/tsl/tsl/framework/bfc_allocator.cc:1120] Free  at ffffb802368de900 of size 256 next 840
+2026-12-30 14:10:10.261696: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802368dea00 of size 1536 next 980
+2026-12-30 14:10:10.261702: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802368df000 of size 1536 next 757
+2026-12-30 14:10:10.261707: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802368df600 of size 2048 next 1029
+2026-12-30 14:10:10.261714: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802368dfe00 of size 34560 next 272
+2026-12-30 14:10:10.261720: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802368e8500 of size 20480000 next 730
+2026-12-30 14:10:10.261725: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80237c70500 of size 28850944 next 1042
+2026-12-30 14:10:10.261731: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802397f4000 of size 34560 next 287
+2026-12-30 14:10:10.261738: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802397fc700 of size 256 next 188
+2026-12-30 14:10:10.261743: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802397fc800 of size 256 next 165
+2026-12-30 14:10:10.261748: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802397fc900 of size 256 next 692
+2026-12-30 14:10:10.261754: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802397fca00 of size 256 next 855
+2026-12-30 14:10:10.261759: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802397fcb00 of size 256 next 685
+2026-12-30 14:10:10.261766: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802397fcc00 of size 768 next 709
+2026-12-30 14:10:10.261770: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802397fcf00 of size 768 next 856
+2026-12-30 14:10:10.261775: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802397fd200 of size 768 next 848
+2026-12-30 14:10:10.261779: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802397fd500 of size 768 next 846
+2026-12-30 14:10:10.261784: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802397fd800 of size 256 next 719
+2026-12-30 14:10:10.261789: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802397fd900 of size 1280 next 755
+2026-12-30 14:10:10.261794: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802397fde00 of size 256 next 825
+2026-12-30 14:10:10.261800: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802397fdf00 of size 768 next 172
+2026-12-30 14:10:10.261805: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802397fe200 of size 768 next 1047
+2026-12-30 14:10:10.261809: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802397fe500 of size 3840 next 1052
+2026-12-30 14:10:10.261815: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802397ff400 of size 1536 next 711
+2026-12-30 14:10:10.261819: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb802397ffa00 of size 1536 next 830
+2026-12-30 14:10:10.261823: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80239800000 of size 1536 next 991
+2026-12-30 14:10:10.261828: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80239800600 of size 1536 next 770
+2026-12-30 14:10:10.261834: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80239800c00 of size 1536 next 1054
+2026-12-30 14:10:10.261840: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80239801200 of size 34560 next 302
+2026-12-30 14:10:10.261846: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80239809900 of size 1536 next 758
+2026-12-30 14:10:10.261850: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb80239809f00 of size 1536 next 723
+2026-12-30 14:10:10.261854: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8023980a500 of size 1536 next 988
+2026-12-30 14:10:10.261860: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8023980ab00 of size 1536 next 984
+2026-12-30 14:10:10.261865: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8023980b100 of size 1536 next 1059
+2026-12-30 14:10:10.261872: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8023980b700 of size 5120 next 1066
+2026-12-30 14:10:10.261879: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8023980cb00 of size 5120 next 1067
+2026-12-30 14:10:10.261887: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8023980df00 of size 23040000 next 53
+2026-12-30 14:10:10.261893: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8023ae06f00 of size 38400000 next 960
+2026-12-30 14:10:10.261899: I external/tsl/tsl/framework/bfc_allocator.cc:1120] InUse at ffffb8023d2a5f00 of size 94535936 next 18446744073709551615
+2026-12-30 14:10:10.261906: I external/tsl/tsl/framework/bfc_allocator.cc:1125]      Summary of in-use Chunks by size: 
+2026-12-30 14:10:10.261913: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 372 Chunks of size 256 totalling 93.0KiB
+2026-12-30 14:10:10.261920: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 50 Chunks of size 512 totalling 25.0KiB
+2026-12-30 14:10:10.261924: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 117 Chunks of size 768 totalling 87.8KiB
+2026-12-30 14:10:10.261929: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 6 Chunks of size 1024 totalling 6.0KiB
+2026-12-30 14:10:10.261933: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 13 Chunks of size 1280 totalling 16.2KiB
+2026-12-30 14:10:10.261940: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 76 Chunks of size 1536 totalling 114.0KiB
+2026-12-30 14:10:10.261946: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 1792 totalling 1.8KiB
+2026-12-30 14:10:10.261951: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 5 Chunks of size 2048 totalling 10.0KiB
+2026-12-30 14:10:10.261957: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 53 Chunks of size 2304 totalling 119.2KiB
+2026-12-30 14:10:10.261961: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 5 Chunks of size 2560 totalling 12.5KiB
+2026-12-30 14:10:10.261966: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 2 Chunks of size 2816 totalling 5.5KiB
+2026-12-30 14:10:10.261970: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 9 Chunks of size 3584 totalling 31.5KiB
+2026-12-30 14:10:10.261975: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 44 Chunks of size 3840 totalling 165.0KiB
+2026-12-30 14:10:10.261979: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 4608 totalling 4.5KiB
+2026-12-30 14:10:10.261985: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 10 Chunks of size 5120 totalling 50.0KiB
+2026-12-30 14:10:10.261990: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 7 Chunks of size 5376 totalling 36.8KiB
+2026-12-30 14:10:10.261995: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 4 Chunks of size 6144 totalling 24.0KiB
+2026-12-30 14:10:10.261999: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 12 Chunks of size 6912 totalling 81.0KiB
+2026-12-30 14:10:10.262017: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 8192 totalling 8.0KiB
+2026-12-30 14:10:10.262027: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 3 Chunks of size 9216 totalling 27.0KiB
+2026-12-30 14:10:10.262033: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 10496 totalling 10.2KiB
+2026-12-30 14:10:10.262038: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 23 Chunks of size 13824 totalling 310.5KiB
+2026-12-30 14:10:10.262042: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 16384 totalling 16.0KiB
+2026-12-30 14:10:10.262048: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 4 Chunks of size 18432 totalling 72.0KiB
+2026-12-30 14:10:10.262053: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 2 Chunks of size 20480 totalling 40.0KiB
+2026-12-30 14:10:10.262058: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 11 Chunks of size 20736 totalling 222.8KiB
+2026-12-30 14:10:10.262062: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 23296 totalling 22.8KiB
+2026-12-30 14:10:10.262067: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 15 Chunks of size 24576 totalling 360.0KiB
+2026-12-30 14:10:10.262073: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 3 Chunks of size 30720 totalling 90.0KiB
+2026-12-30 14:10:10.262078: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 11 Chunks of size 34560 totalling 371.2KiB
+2026-12-30 14:10:10.262084: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 36096 totalling 35.2KiB
+2026-12-30 14:10:10.262089: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 38656 totalling 37.8KiB
+2026-12-30 14:10:10.262094: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 48384 totalling 47.2KiB
+2026-12-30 14:10:10.262100: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 3 Chunks of size 49152 totalling 144.0KiB
+2026-12-30 14:10:10.262104: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 20 Chunks of size 98304 totalling 1.88MiB
+2026-12-30 14:10:10.262109: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 4 Chunks of size 147456 totalling 576.0KiB
+2026-12-30 14:10:10.262113: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 14 Chunks of size 221184 totalling 2.95MiB
+2026-12-30 14:10:10.262118: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 286720 totalling 280.0KiB
+2026-12-30 14:10:10.262123: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 2 Chunks of size 368640 totalling 720.0KiB
+2026-12-30 14:10:10.262132: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 416768 totalling 407.0KiB
+2026-12-30 14:10:10.262137: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 15 Chunks of size 614400 totalling 8.79MiB
+2026-12-30 14:10:10.262141: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 6 Chunks of size 802816 totalling 4.59MiB
+2026-12-30 14:10:10.262146: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 808960 totalling 790.0KiB
+2026-12-30 14:10:10.262150: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 5 Chunks of size 1204224 totalling 5.74MiB
+2026-12-30 14:10:10.262155: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 3 Chunks of size 1228800 totalling 3.52MiB
+2026-12-30 14:10:10.262161: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 4 Chunks of size 1384448 totalling 5.28MiB
+2026-12-30 14:10:10.262166: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 1385984 totalling 1.32MiB
+2026-12-30 14:10:10.262172: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 1605632 totalling 1.53MiB
+2026-12-30 14:10:10.262176: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 3 Chunks of size 1638400 totalling 4.69MiB
+2026-12-30 14:10:10.262180: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 2076672 totalling 1.98MiB
+2026-12-30 14:10:10.262185: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 2408448 totalling 2.30MiB
+2026-12-30 14:10:10.262189: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 2455552 totalling 2.34MiB
+2026-12-30 14:10:10.262195: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 3489792 totalling 3.33MiB
+2026-12-30 14:10:10.262200: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 3 Chunks of size 3840000 totalling 10.99MiB
+2026-12-30 14:10:10.262205: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 3841536 totalling 3.66MiB
+2026-12-30 14:10:10.262210: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 16 Chunks of size 4816896 totalling 73.50MiB
+2026-12-30 14:10:10.262214: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 6230016 totalling 5.94MiB
+2026-12-30 14:10:10.262219: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 9 Chunks of size 7225344 totalling 62.02MiB
+2026-12-30 14:10:10.262225: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 2 Chunks of size 7680000 totalling 14.65MiB
+2026-12-30 14:10:10.262230: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 9 Chunks of size 8306688 totalling 71.30MiB
+2026-12-30 14:10:10.262236: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 10081280 totalling 9.61MiB
+2026-12-30 14:10:10.262241: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 2 Chunks of size 10240000 totalling 19.53MiB
+2026-12-30 14:10:10.262246: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 10579968 totalling 10.09MiB
+2026-12-30 14:10:10.262252: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 11059200 totalling 10.55MiB
+2026-12-30 14:10:10.262257: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 15360000 totalling 14.65MiB
+2026-12-30 14:10:10.262261: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 20480000 totalling 19.53MiB
+2026-12-30 14:10:10.262265: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 4 Chunks of size 23040000 totalling 87.89MiB
+2026-12-30 14:10:10.262270: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 24317952 totalling 23.19MiB
+2026-12-30 14:10:10.262274: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 26873856 totalling 25.63MiB
+2026-12-30 14:10:10.262279: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 28433152 totalling 27.12MiB
+2026-12-30 14:10:10.262284: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 28850944 totalling 27.51MiB
+2026-12-30 14:10:10.262290: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 37935616 totalling 36.18MiB
+2026-12-30 14:10:10.262297: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 38400000 totalling 36.62MiB
+2026-12-30 14:10:10.262303: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 38478080 totalling 36.70MiB
+2026-12-30 14:10:10.262307: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 63922176 totalling 60.96MiB
+2026-12-30 14:10:10.262312: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 94197248 totalling 89.83MiB
+2026-12-30 14:10:10.262316: I external/tsl/tsl/framework/bfc_allocator.cc:1128] 1 Chunks of size 94535936 totalling 90.16MiB
+2026-12-30 14:10:10.262321: I external/tsl/tsl/framework/bfc_allocator.cc:1132] Sum Total of in-use chunks: 923.38MiB
+2026-12-30 14:10:10.262343: I external/tsl/tsl/framework/bfc_allocator.cc:1134] Total bytes in pool: 982310912 memory_limit_: 11207256883 available bytes: 10224945971 curr_region_allocation_bytes_: 22414514176
+2026-12-30 14:10:10.262377: I external/tsl/tsl/framework/bfc_allocator.cc:1139] Stats: 
+Limit:                     11207256883
+InUse:                       968236544
+MaxInUse:                    975468544
+NumAllocs:                        6585
+MaxAllocSize:                 94535936
+Reserved:                            0
+PeakReserved:                        0
+LargestFreeBlock:                    0
+
+2026-12-30 14:10:10.262405: W external/tsl/tsl/framework/bfc_allocator.cc:522] **********************************************************x*****************xxx**********x*******xxx
+terminate called after throwing an instance of 'absl::lts_20230125::BadStatusOrAccess'
+  what():  Bad StatusOr access: RESOURCE_EXHAUSTED: Out of memory while trying to allocate 11943936 bytes.
